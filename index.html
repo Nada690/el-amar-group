@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
@@ -71,11 +71,2422 @@
 <body class="antialiased selection:bg-gold/30 selection:text-navy">
   <div id="root"></div>
 
-  <script type="text/babel" src="js/i18n.js"></script>
-  <script type="text/babel" src="js/data.js"></script>
-  <script type="text/babel" src="js/components.js"></script>
-  <script type="text/babel" src="js/pages-public.js"></script>
-  <script type="text/babel" src="js/pages-portal.js"></script>
-  <script type="text/babel" src="js/app.js"></script>
+  <script type="text/babel">
+window.EL_AMAR_I18N = {
+  en: {
+    brand: "El Amar Group",
+    brandSub: "Real Estate & Developments",
+    hotline: "19783",
+    email: "info@elamargroup.com",
+    addresses: "120 Al-Thawra St., Heliopolis — 3 Bahler Passage, Qasr El-Nil St., Cairo, Egypt",
+    langToggle: "عربي",
+    nav: {
+      home: "Home",
+      about: "About Us",
+      projects: "Our Projects",
+      faq: "FAQ",
+      contact: "Contact Us",
+      portal: "Client Portal",
+    },
+    home: {
+      heroBadge: "North Coast Premier Destinations",
+      heroTitle1: "Shores – North Coast",
+      heroSub1: "Experience Mediterranean luxury with private lagoons, panoramic sea views, and world-class resort amenities.",
+      heroTitle2: "Marina Flowers – North Coast",
+      heroSub2: "A vibrant coastal sanctuary designed for family serenity, lush landscapes, and timeless architectural elegance.",
+      exploreProjects: "Explore Projects",
+      clientPortal: "Client Portal",
+      stats: {
+        years: "35+",
+        yearsLabel: "Years of Excellence",
+        projects: "28+",
+        projectsLabel: "Delivered Projects",
+        resorts: "6",
+        resortsLabel: "Coastal Resorts",
+        families: "4,500+",
+        familiesLabel: "Happy Families",
+      },
+      featuredTitle: "Featured Developments",
+      featuredSub: "Discover our signature coastal resorts and urban residential landmarks across Egypt.",
+      viewDetails: "View Project Details",
+      quickInquiryTitle: "Ready to Find Your Dream Unit?",
+      quickInquirySub: "Speak directly with our property consultants or call our hotline 19783.",
+      requestCallback: "Request Consultation",
+    },
+    about: {
+      title: "About El Amar Group",
+      subtitle: "Building enduring communities and coastal landmarks in Egypt for over three decades.",
+      historyTitle: "Our Legacy & History",
+      historyText: "Founded with a vision to redefine residential and coastal living in Egypt, El Amar Group has delivered over 28 landmark developments across Cairo and the North Coast. From Heliopolis to Marina Flowers and Shores, our commitment to architectural integrity, prime locations, and timely delivery remains unmatched.",
+      missionTitle: "Our Mission",
+      missionText: "To craft sustainable, high-value real estate developments that blend modern architectural standards with authentic Egyptian hospitality and seamless post-handover care.",
+      visionTitle: "Our Vision",
+      visionText: "To be Egypt's most trusted developer of integrated coastal resorts and urban communities, setting benchmarks in quality, transparency, and client satisfaction.",
+      leadershipTitle: "Leadership Message",
+      leadershipQuote: "Every unit we deliver is a promise kept. Our integrated Client Portal reflects our belief in complete transparency from contract signing to key handover and beyond.",
+      leadershipAuthor: "Board of Directors — El Amar Group",
+      standardsTitle: "Architectural Standards",
+      milestonesTitle: "Delivered Milestones",
+    },
+    projects: {
+      title: "Our Projects",
+      subtitle: "Explore our portfolio of coastal resorts, residential compounds, and commercial hubs.",
+      all: "All",
+      coastal: "Coastal",
+      residential: "Residential",
+      commercial: "Commercial",
+      startingFrom: "Starting from",
+      areaRange: "Areas",
+      delivery: "Delivery",
+      viewProject: "View Details",
+      backToProjects: "Back to Projects",
+      highlights: "Location Highlights",
+      unitTypes: "Unit Types & Areas",
+      amenities: "Resort & Project Amenities",
+      masterPlan: "Master Plan Overview",
+      gallery: "Project Gallery",
+      inquireTitle: "Inquire About This Project",
+      inquireSuccess: "Thank you! Our sales team will contact you shortly.",
+    },
+    faq: {
+      title: "Frequently Asked Questions",
+      subtitle: "Everything you need to know about booking, payments, finishing packages, and handover.",
+      categories: {
+        booking: "Booking & Contracting",
+        payment: "Payment Plans & Installments",
+        finishing: "Finishing Packages",
+        delivery: "Delivery & Handover",
+      },
+    },
+    contact: {
+      title: "Contact Us",
+      subtitle: "We are here to assist you. Reach out via our hotline, visit our Cairo branches, or send us a message.",
+      formTitle: "Send Us a Message",
+      name: "Full Name",
+      phone: "Phone Number",
+      project: "Project of Interest",
+      message: "Your Message",
+      send: "Send Inquiry",
+      sentSuccess: "Your inquiry has been received! Our team will reach out within 24 hours.",
+      hotlineTitle: "Direct Hotline",
+      branchesTitle: "Our Head Offices",
+      heliopolis: "Heliopolis Head Office",
+      heliopolisAddr: "120 Al-Thawra St., Heliopolis, Cairo, Egypt",
+      qasr: "Downtown / Qasr El-Nil Office",
+      qasrAddr: "3 Bahler Passage, Qasr El-Nil St., Cairo, Egypt",
+      hours: "Sun – Thu: 9:00 AM – 6:00 PM",
+      mapTitle: "Head Office Location Map",
+    },
+    portal: {
+      loginTitle: "Client Portal Login",
+      loginSub: "Access your unit details, finishing options, payment schedule, and construction updates.",
+      unitCode: "Unit Code",
+      unitCodePlaceholder: "e.g., SH-A204 or MF-B108",
+      passwordOtp: "Password or OTP",
+      passwordPlaceholder: "elamar2026 or OTP 482910",
+      signIn: "Sign In to Portal",
+      backToHome: "Back to Public Website",
+      demoHint: "Demo Accounts: SH-A204 or MF-B108 | Pass: elamar2026 | OTP: 482910",
+      invalidCreds: "Invalid Unit Code or Password/OTP. Try SH-A204 with elamar2026.",
+      logout: "Sign Out",
+      switchUnit: "Switch Demo Unit",
+      sections: {
+        myUnit: "My Unit",
+        finishing: "Finishing Options",
+        preview: "Live Preview",
+        payments: "Pricing & Payments",
+        construction: "Construction Progress",
+        documents: "Documents",
+        maintenance: "Maintenance",
+        messages: "Messages & Announcements",
+      },
+      unitSummary: {
+        area: "Area",
+        bedrooms: "Bedrooms",
+        bathrooms: "Bathrooms",
+        status: "Status",
+        delivered: "Delivered",
+        inProgress: "In Progress",
+      },
+      myUnit: {
+        masterPlanTitle: "Unit Location on Master Plan",
+        legendYourUnit: "Your Unit",
+        legendBuildings: "Buildings",
+        legendFacilities: "Facilities & Lagoons",
+        floorPlanTitle: "2D Architectural Unit Floor Plan",
+        unitDetailsTitle: "Unit Details",
+        projectProgressTitle: "Project Progress",
+        labels: {
+          unitNumber: "Unit Number",
+          unitType: "Unit Type",
+          project: "Project",
+          zone: "Zone / Building",
+          floor: "Floor",
+          area: "Total Area",
+          bedrooms: "Bedrooms",
+          bathrooms: "Bathrooms",
+        },
+      },
+      finishing: {
+        title: "Finishing Options & Live Preview",
+        subtitle: "Customize your unit finishes and preview the total cost in real time.",
+        tabs: {
+          general: "General",
+          bathrooms: "Bathrooms",
+          kitchen: "Kitchen",
+        },
+        selectRoom: "Select Room",
+        included: "Included",
+        livePreview: "Live Unit Preview",
+        totalUpgrades: "Total Finishing Upgrades",
+        saveSelections: "Save Finishing Selections",
+        savedToast: "Finishing selections saved to your unit profile!",
+      },
+      payments: {
+        title: "Pricing & Payment Schedule",
+        basePrice: "Base Unit Price",
+        upgradesPrice: "Selected Finishing Upgrades",
+        totalContract: "Total Contract Value",
+        printSchedule: "Print / Save PDF",
+        installment: "Installment",
+        dueDate: "Due Date",
+        amount: "Amount (EGP)",
+        status: "Status",
+        receipt: "Receipt",
+        paid: "Paid",
+        upcoming: "Upcoming",
+        pending: "Pending",
+        downloadReceipt: "View Receipt",
+      },
+      construction: {
+        title: "Construction Progress & Site Updates",
+        overall: "Overall Completion",
+      },
+      documents: {
+        title: "Unit Documents & Contracts",
+        searchPlaceholder: "Search documents...",
+        allTypes: "All",
+        download: "Download PDF",
+      },
+      maintenance: {
+        title: "Post-Handover Maintenance",
+        newTicket: "Submit New Request",
+        category: "Category",
+        subject: "Subject",
+        description: "Description",
+        submit: "Submit Ticket",
+        myTickets: "My Maintenance Requests",
+      },
+      messages: {
+        title: "Messages & Announcements",
+        supportChat: "El Amar Customer Service",
+        typeMessage: "Type your message...",
+        send: "Send",
+        announcements: "Resort & Community Announcements",
+      },
+    },
+    footer: {
+      rights: "© 2026 El Amar Group (مجموعة العمار). All rights reserved.",
+      quickLinks: "Quick Links",
+      contactInfo: "Contact Information",
+    },
+  },
+  ar: {
+    brand: "مجموعة العمار",
+    brandSub: "للتطوير العقاري والسياحي",
+    hotline: "19783",
+    email: "info@elamargroup.com",
+    addresses: "120 شارع الثورة، مصر الجديدة — 3 ممر بهلر، شارع قصر النيل، القاهرة، مصر",
+    langToggle: "English",
+    nav: {
+      home: "الرئيسية",
+      about: "من نحن",
+      projects: "مشاريعنا",
+      faq: "الأسئلة الشائعة",
+      contact: "اتصل بنا",
+      portal: "بوابة العملاء",
+    },
+    home: {
+      heroBadge: "وجهات الساحل الشمالي المتميزة",
+      heroTitle1: "شورز – الساحل الشمالي",
+      heroSub1: "استمتع بفخامة البحر المتوسط مع البحيرات الخاصة والإطلالات البانورامية والخدمات الفندقية المتكاملة.",
+      heroTitle2: "مارينا فلاورز – الساحل الشمالي",
+      heroSub2: "ملاذ ساحلي نابض بالحياة مصمم لهدوء العائلة وسط المساحات الخضراء والتصميم المعماري الراقي.",
+      exploreProjects: "استكشف المشاريع",
+      clientPortal: "بوابة العملاء",
+      stats: {
+        years: "+35",
+        yearsLabel: "عاماً من الخبرة",
+        projects: "+28",
+        projectsLabel: "مشروعاً تم تسليمه",
+        resorts: "6",
+        resortsLabel: "منتجعات ساحلية",
+        families: "+4,500",
+        familiesLabel: "عائلة سعيدة",
+      },
+      featuredTitle: "أبرز المشاريع",
+      featuredSub: "اكتشف منتجعاتنا الساحلية ومجمعاتنا السكنية المتميزة في مصر.",
+      viewDetails: "عرض تفاصيل المشروع",
+      quickInquiryTitle: "هل أنت مستعد لامتلاك وحدتك؟",
+      quickInquirySub: "تحدث مباشرة مع مستشاري المبيعات أو اتصل بالخط الساخن 19783.",
+      requestCallback: "اطلب استشارة",
+    },
+    about: {
+      title: "عن مجموعة العمار",
+      subtitle: "نبني مجتمعات عمرانية ومنتجعات ساحلية رائدة في مصر لأكثر من ثلاثة عقود.",
+      historyTitle: "تاريخنا وإرثنا",
+      historyText: "تأسست مجموعة العمار برؤية تهدف إلى إعادة تعريف الحياة السكنية والساحلية في مصر، حيث سلمت أكثر من 28 مشروعاً بارزاً في القاهرة والساحل الشمالي. من مصر الجديدة إلى مارينا فلاورز وشورز، يظل التزامنا بالجودة المعمارية والمواقع المتميزة والالتزام بمواعيد التسليم لا مثيل له.",
+      missionTitle: "رسالتنا",
+      missionText: "تقديم مشاريع عقارية مستدامة وعالية القيمة تجمع بين المعايير المعمارية الحديثة والضيافة المصرية الأصيلة وخدمات ما بعد التسليم.",
+      visionTitle: "رؤيتنا",
+      visionText: "أن نكون المطور العقاري الأكثر ثقة في مصر للمنتجعات الساحلية والمجتمعات العمرانية المتكاملة، مع وضع معايير جديدة للجودة والشفافية.",
+      leadershipTitle: "كلمة الإدارة",
+      leadershipQuote: "كل وحدة نسلمها هي عهد نفي به. تعكس بوابة العملاء المتكاملة إيماننا بالشفافية الكاملة من لحظة التعاقد وحتى استلام المفتاح وما بعده.",
+      leadershipAuthor: "مجلس الإدارة — مجموعة العمار",
+      standardsTitle: "المعايير المعمارية",
+      milestonesTitle: "أبرز الإنجازات المسلمة",
+    },
+    projects: {
+      title: "مشاريعنا",
+      subtitle: "استكشف محفظتنا من المنتجعات الساحلية والمجمعات السكنية والمراكز التجارية.",
+      all: "الكل",
+      coastal: "ساحلي",
+      residential: "سكني",
+      commercial: "تجاري",
+      startingFrom: "تبدأ من",
+      areaRange: "المساحات",
+      delivery: "التسليم",
+      viewProject: "عرض التفاصيل",
+      backToProjects: "العودة إلى المشاريع",
+      highlights: "مميزات الموقع",
+      unitTypes: "أنواع الوحدات والمساحات",
+      amenities: "مرافق وخدمات المشروع",
+      masterPlan: "نظرة عامة على المخطط العام",
+      gallery: "معرض الصور",
+      inquireTitle: "استفسر عن هذا المشروع",
+      inquireSuccess: "شكراً لك! سيتواصل معك فريق المبيعات قريباً.",
+    },
+    faq: {
+      title: "الأسئلة الشائعة",
+      subtitle: "كل ما تحتاج معرفته عن الحجز والتعاقد، أنظمة السداد، باقات التشطيب، والتسليم.",
+      categories: {
+        booking: "الحجز والتعاقد",
+        payment: "أنظمة السداد والأقساط",
+        finishing: "باقات التشطيب",
+        delivery: "التسليم والاستلام",
+      },
+    },
+    contact: {
+      title: "اتصل بنا",
+      subtitle: "نحن هنا لمساعدتك. تواصل معنا عبر الخط الساخن، أو قم بزيارة فروعنا بالقاهرة، أو أرسل لنا رسالة.",
+      formTitle: "أرسل لنا رسالة",
+      name: "الاسم الكامل",
+      phone: "رقم الهاتف",
+      project: "المشروع المهتم به",
+      message: "رسالتك",
+      send: "إرسال الاستفسار",
+      sentSuccess: "تم استلام استفسارك بنجاح! سيتواصل معك فريقنا خلال 24 ساعة.",
+      hotlineTitle: "الخط الساخن المباشر",
+      branchesTitle: "المقار الرئيسية",
+      heliopolis: "المقر الرئيسي – مصر الجديدة",
+      heliopolisAddr: "120 شارع الثورة، مصر الجديدة، القاهرة، مصر",
+      qasr: "فرع وسط البلد – قصر النيل",
+      qasrAddr: "3 ممر بهلر، شارع قصر النيل، القاهرة، مصر",
+      hours: "الأحد – الخميس: 9:00 صباحاً – 6:00 مساءً",
+      mapTitle: "خريطة موقع المقر الرئيسي",
+    },
+    portal: {
+      loginTitle: "تسجيل الدخول لبوابة العملاء",
+      loginSub: "تابع تفاصيل وحدتك، خيارات التشطيب، جدول الأقساط، ومراحل التنفيذ.",
+      unitCode: "كود الوحدة",
+      unitCodePlaceholder: "مثال: SH-A204 أو MF-B108",
+      passwordOtp: "كلمة المرور أو رمز التحقق",
+      passwordPlaceholder: "elamar2026 أو الرمز 482910",
+      signIn: "دخول إلى البوابة",
+      backToHome: "العودة للموقع الرئيسي",
+      demoHint: "حسابات تجريبية: SH-A204 أو MF-B108 | كلمة المرور: elamar2026 | الرمز: 482910",
+      invalidCreds: "كود الوحدة أو كلمة المرور غير صحيحة. جرب SH-A204 مع elamar2026.",
+      logout: "تسجيل الخروج",
+      switchUnit: "تبديل الوحدة التجريبية",
+      sections: {
+        myUnit: "وحدتي",
+        finishing: "خيارات التشطيب",
+        preview: "المعاينة الحية",
+        payments: "الأسعار والمدفوعات",
+        construction: "مراحل التنفيذ",
+        documents: "المستندات",
+        maintenance: "الصيانة",
+        messages: "الرسائل والإعلانات",
+      },
+      unitSummary: {
+        area: "المساحة",
+        bedrooms: "غرف النوم",
+        bathrooms: "الحمامات",
+        status: "الحالة",
+        delivered: "تم التسليم",
+        inProgress: "قيد التنفيذ",
+      },
+      myUnit: {
+        masterPlanTitle: "موقع الوحدة على المخطط العام",
+        legendYourUnit: "وحدتك",
+        legendBuildings: "المباني",
+        legendFacilities: "المرافق والبحيرات",
+        floorPlanTitle: "المخطط المعماري ثنائي الأبعاد للوحدة",
+        unitDetailsTitle: "تفاصيل الوحدة",
+        projectProgressTitle: "نسب إنجاز المشروع",
+        labels: {
+          unitNumber: "رقم الوحدة",
+          unitType: "نوع الوحدة",
+          project: "المشروع",
+          zone: "المنطقة / المبنى",
+          floor: "الدور",
+          area: "المساحة الكلية",
+          bedrooms: "غرف النوم",
+          bathrooms: "الحمامات",
+        },
+      },
+      finishing: {
+        title: "خيارات التشطيب والمعاينة الحية",
+        subtitle: "خصص تشطيبات وحدتك وشاهد التكلفة الإجمالية بشكل فوري.",
+        tabs: {
+          general: "عام",
+          bathrooms: "الحمامات",
+          kitchen: "المطبخ",
+        },
+        selectRoom: "اختر الغرفة",
+        included: "مشمول",
+        livePreview: "المعاينة الحية للوحدة",
+        totalUpgrades: "إجمالي ترقيات التشطيب",
+        saveSelections: "حفظ اختيارات التشطيب",
+        savedToast: "تم حفظ اختيارات التشطيب في ملف وحدتك!",
+      },
+      payments: {
+        title: "الأسعار وجدول الأقساط",
+        basePrice: "السعر الأساسي للوحدة",
+        upgradesPrice: "ترقيات التشطيب المختارة",
+        totalContract: "إجمالي قيمة العقد",
+        printSchedule: "طباعة / حفظ PDF",
+        installment: "القسط",
+        dueDate: "تاريخ الاستحقاق",
+        amount: "المبلغ (ج.م)",
+        status: "الحالة",
+        receipt: "الإيصال",
+        paid: "مدفوع",
+        upcoming: "قادم",
+        pending: "معلق",
+        downloadReceipt: "عرض الإيصال",
+      },
+      construction: {
+        title: "تقدم الأعمال الإنشائية وتحديثات الموقع",
+        overall: "نسبة الإنجاز الكلية",
+      },
+      documents: {
+        title: "مستندات الوحدة والعقود",
+        searchPlaceholder: "ابحث في المستندات...",
+        allTypes: "الكل",
+        download: "تحميل PDF",
+      },
+      maintenance: {
+        title: "طلبات الصيانة ما بعد التسليم",
+        newTicket: "تقديم طلب جديد",
+        category: "الفئة",
+        subject: "الموضوع",
+        description: "الوصف",
+        submit: "إرسال الطلب",
+        myTickets: "طلبات الصيانة الخاصة بي",
+      },
+      messages: {
+        title: "الرسائل والإعلانات",
+        supportChat: "خدمة عملاء مجموعة العمار",
+        typeMessage: "اكتب رسالتك هنا...",
+        send: "إرسال",
+        announcements: "إعلانات المنتجع والمجتمع",
+      },
+    },
+    footer: {
+      rights: "© 2026 مجموعة العمار. جميع الحقوق محفوظة.",
+      quickLinks: "روابط سريعة",
+      contactInfo: "بيانات التواصل",
+    },
+  },
+};
+
+</script>
+<script type="text/babel">
+window.EL_AMAR_DATA = {
+  projects: [
+    {
+      slug: "shores-north-coast",
+      category: "coastal",
+      name: { en: "Shores – North Coast", ar: "شورز – الساحل الشمالي" },
+      location: { en: "Km 76, North Coast, Egypt", ar: "الكيلو 76، الساحل الشمالي، مصر" },
+      price: { en: "6,200,000 EGP", ar: "6,200,000 ج.م" },
+      areaRange: { en: "95 – 240 m²", ar: "95 – 240 م²" },
+      delivery: { en: "2027", ar: "2027" },
+      image: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80",
+      gallery: [
+        "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1000&q=80",
+      ],
+      summary: {
+        en: "An exclusive Mediterranean resort featuring crystal lagoons, private sandy beaches, and contemporary chalets and villas.",
+        ar: "منتجع متوسطي حصري يتميز بالبحيرات الكريستالية والشواطئ الرملية الخاصة والشاليهات والفيلات العصرية.",
+      },
+      highlights: {
+        en: ["15 mins from New Alamein City", "Direct Mediterranean beachfront", "25 mins from Borg El Arab Airport", "Integrated commercial promenade"],
+        ar: ["15 دقيقة من مدينة العلمين الجديدة", "واجهة مباشرة على البحر المتوسط", "25 دقيقة من مطار برج العرب", "ممشى تجاري متكامل"],
+      },
+      unitTypes: [
+        { type: { en: "2-Bedroom Chalet", ar: "شاليه غرفتين" }, area: "110 m²", price: "6,200,000 EGP" },
+        { type: { en: "3-Bedroom Chalet", ar: "شاليه 3 غرف" }, area: "150 m²", price: "8,400,000 EGP" },
+        { type: { en: "Twin House Villa", ar: "فيلا توين هاوس" }, area: "240 m²", price: "14,500,000 EGP" },
+      ],
+      amenities: {
+        en: ["Private Beach Club", "Crystal Lagoons", "Infinity Pools", "5-Star Boutique Hotel", "Kids Aqua Park", "24/7 Smart Security"],
+        ar: ["نادي شاطئ خاص", "بحيرات كريستالية", "حمامات سباحة إنفينيتي", "فندق بوتيك 5 نجوم", "أكوا بارك للأطفال", "أمن ذكي على مدار الساعة"],
+      },
+    },
+    {
+      slug: "marina-flowers",
+      category: "coastal",
+      name: { en: "Marina Flowers – North Coast", ar: "مارينا فلاورز – الساحل الشمالي" },
+      location: { en: "Km 92, North Coast, Egypt", ar: "الكيلو 92، الساحل الشمالي، مصر" },
+      price: { en: "4,850,000 EGP", ar: "4,850,000 ج.م" },
+      areaRange: { en: "85 – 185 m²", ar: "85 – 185 م²" },
+      delivery: { en: "Ready to Move", ar: "جاهز للاستلام" },
+      image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+      gallery: [
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80",
+      ],
+      summary: {
+        en: "A vibrant, family-friendly coastal community with botanical gardens, 12 swimming pools, and immediate delivery units.",
+        ar: "مجتمع ساحلي نابض بالحياة وصديق للعائلة مع حدائق نباتية و12 حمام سباحة ووحدات جاهزة للاستلام الفوري.",
+      },
+      highlights: {
+        en: ["Steps from Marina El Alamein", "80% lush greenery & water features", "Immediate handover available", "Active summer community"],
+        ar: ["خطوات من مارينا العلمين", "80% مساحات خضراء ومسطحات مائية", "استلام فوري متاح", "مجتمع صيفي نشط"],
+      },
+      unitTypes: [
+        { type: { en: "2-Bedroom Chalet", ar: "شاليه غرفتين" }, area: "120 m²", price: "4,850,000 EGP" },
+        { type: { en: "Garden Chalet", ar: "شاليه بحديقة" }, area: "145 m²", price: "5,900,000 EGP" },
+        { type: { en: "Roof Penthouse", ar: "بنتهاوس بروف" }, area: "185 m²", price: "7,200,000 EGP" },
+      ],
+      amenities: {
+        en: ["12 Swimming Pools", "Botanical Walkways", "Sports Courts", "Supermarket & Pharmacy", "Family Clubhouse", "Mosque"],
+        ar: ["12 حمام سباحة", "ممشى نباتي", "ملاعب رياضية", "سوبر ماركت وصيدلية", "كلوب هاوس عائلي", "مسجد"],
+      },
+    },
+    {
+      slug: "al-thawra-residence",
+      category: "residential",
+      name: { en: "Al-Thawra Residence – Heliopolis", ar: "ريزيدنس الثورة – مصر الجديدة" },
+      location: { en: "Heliopolis, Cairo, Egypt", ar: "مصر الجديدة، القاهرة، مصر" },
+      price: { en: "7,900,000 EGP", ar: "7,900,000 ج.م" },
+      areaRange: { en: "140 – 260 m²", ar: "140 – 260 م²" },
+      delivery: { en: "2026", ar: "2026" },
+      image: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80",
+      gallery: [
+        "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80",
+      ],
+      summary: {
+        en: "Boutique luxury apartments in the heart of Heliopolis featuring smart home readiness and underground parking.",
+        ar: "شقق سكنية فاخرة في قلب مصر الجديدة مجهزة بأنظمة المنزل الذكي وجراجات تحت الأرض.",
+      },
+      highlights: {
+        en: ["Prime Al-Thawra St. frontage", "10 mins from Cairo Airport", "Smart home infrastructure", "Double-glazed acoustic facades"],
+        ar: ["واجهة متميزة على شارع الثورة", "10 دقائق من مطار القاهرة", "بنية تحتية للمنزل الذكي", "واجهات عازلة للصوت"],
+      },
+      unitTypes: [
+        { type: { en: "Luxury Apartment", ar: "شقة فاخرة" }, area: "165 m²", price: "7,900,000 EGP" },
+        { type: { en: "Duplex", ar: "دوبلكس" }, area: "260 m²", price: "12,400,000 EGP" },
+      ],
+      amenities: {
+        en: ["Underground Parking", "Concierge Lobby", "Gym & Spa", "Backup Generators", "24/7 CCTV"],
+        ar: ["جراج تحت الأرض", "لوبي استقبال فندقي", "جيم وسبا", "مولدات احتياطية", "كاميرات مراقبة"],
+      },
+    },
+    {
+      slug: "el-amar-plaza",
+      category: "commercial",
+      name: { en: "El Amar Plaza – New Cairo", ar: "العمار بلازا – القاهرة الجديدة" },
+      location: { en: "90th Street, New Cairo, Egypt", ar: "شارع التسعين، القاهرة الجديدة، مصر" },
+      price: { en: "5,400,000 EGP", ar: "5,400,000 ج.م" },
+      areaRange: { en: "65 – 320 m²", ar: "65 – 320 م²" },
+      delivery: { en: "2027", ar: "2027" },
+      image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+      gallery: [
+        "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80",
+      ],
+      summary: {
+        en: "Grade-A administrative offices and flagship retail spaces in New Cairo's premier business corridor.",
+        ar: "مكاتب إدارية فئة A ومساحات تجارية رئيسية في أهم محور أعمال بالقاهرة الجديدة.",
+      },
+      highlights: {
+        en: ["Direct 90th Street access", "LEED-inspired glass facade", "High-speed fiber optic", "Executive meeting lounges"],
+        ar: ["وصول مباشر لشارع التسعين", "واجهة زجاجية حديثة", "إنترنت فائق السرعة", "قاعات اجتماعات تنفيذية"],
+      },
+      unitTypes: [
+        { type: { en: "Administrative Office", ar: "مكتب إداري" }, area: "85 m²", price: "5,400,000 EGP" },
+        { type: { en: "Retail Showroom", ar: "معرض تجاري" }, area: "180 m²", price: "14,200,000 EGP" },
+      ],
+      amenities: {
+        en: ["Valet Parking", "Business Center", "Food Court", "Central AC", "Smart Access Control"],
+        ar: ["خدمة صف السيارات", "مركز أعمال", "منطقة مطاعم", "تكييف مركزي", "تحكم ذكي بالدخول"],
+      },
+    },
+  ],
+  faqs: [
+    {
+      category: "booking",
+      q: { en: "What documents are required to reserve a unit?", ar: "ما هي المستندات المطلوبة لحجز وحدة؟" },
+      a: { en: "A valid National ID or Passport, proof of residence, and the initial reservation deposit.", ar: "بطاقة رقم قومي أو جواز سفر ساري، إثبات محل إقامة، ومقدم الحجز المبدئي." },
+    },
+    {
+      category: "booking",
+      q: { en: "Can I book a unit remotely from abroad?", ar: "هل يمكنني حجز وحدة عن بُعد من خارج مصر؟" },
+      a: { en: "Yes, our international sales team facilitates digital reservations, bank transfers, and power-of-attorney contracting.", ar: "نعم، يسهل فريق المبيعات الدولي لدينا الحجز الإلكتروني والتحويلات البنكية والتعاقد عبر التوكيل الرسمي." },
+    },
+    {
+      category: "payment",
+      q: { en: "What are the available installment plans?", ar: "ما هي أنظمة السداد المتاحة؟" },
+      a: { en: "We offer flexible plans starting from 10% down payment with installments up to 7 years, interest-free.", ar: "نقدم أنظمة سداد مرنة تبدأ من 10% مقدم وتقسيط حتى 7 سنوات بدون فوائد." },
+    },
+    {
+      category: "payment",
+      q: { en: "How can I track my paid and upcoming installments?", ar: "كيف يمكنني متابعة الأقساط المدفوعة والقادمة؟" },
+      a: { en: "Log into the El Amar Client Portal using your Unit Code to view your real-time payment schedule and download receipts.", ar: "سجل الدخول إلى بوابة عملاء مجموعة العمار باستخدام كود وحدتك لعرض جدول الأقساط وتحميل الإيصالات." },
+    },
+    {
+      category: "finishing",
+      q: { en: "Can I customize my unit's flooring, tiles, and mixers?", ar: "هل يمكنني تخصيص الأرضيات والسيراميك والخلاطات لوحدتي؟" },
+      a: { en: "Yes! Through the Finishing Options section in the Client Portal, you can select from curated Cleopatra Porcelain/Ceramic packages and preview costs live.", ar: "نعم! من خلال قسم خيارات التشطيب في بوابة العملاء، يمكنك الاختيار من باقات سيراميك وبورسلين كليوباترا ومعاينة التكلفة فوراً." },
+    },
+    {
+      category: "delivery",
+      q: { en: "What is included in the post-handover maintenance service?", ar: "ماذا تشمل خدمة الصيانة ما بعد التسليم؟" },
+      a: { en: "Our dedicated facility management team covers plumbing, electrical, HVAC, and common area landscaping, all trackable via the Portal.", ar: "يغطي فريق إدارة المرافق لدينا أعمال السباكة والكهرباء والتكييف وتنسيق الحدائق، ويمكن متابعة الطلبات عبر البوابة." },
+    },
+  ],
+  finishingCatalog: {
+    general: [
+      {
+        key: "mainFlooring",
+        label: { en: "Main Flooring", ar: "الأرضيات الرئيسية" },
+        options: [
+          { id: "titanic-60", name: "Cleopatra Titanic 60×60", type: "Porcelain", price: 0, color: "#D6CFC2" },
+          { id: "celyne", name: "Cleopatra Celyne", type: "Porcelain", price: 15000, color: "#E5DEC9" },
+          { id: "dina", name: "Cleopatra Dina", type: "Ceramic", price: 0, color: "#C9C0B1" },
+          { id: "sky-ivory", name: "Cleopatra Sky Ivory", type: "Porcelain", price: 18500, color: "#F2EDE4" },
+        ],
+      },
+      {
+        key: "wallPaint",
+        label: { en: "Wall Paint", ar: "دهانات الحوائط" },
+        options: [
+          { id: "jotun-ivory", name: "Jotun Fenomastic Ivory", type: "Matte Silk", price: 0, color: "#F5F2EB" },
+          { id: "jotun-sand", name: "Jotun Warm Sand", type: "Matte Silk", price: 6500, color: "#E6DFD3" },
+          { id: "jotun-greige", name: "Jotun Modern Greige", type: "Washable", price: 8000, color: "#D5D0C8" },
+        ],
+      },
+      {
+        key: "doorDesign",
+        label: { en: "Door Design", ar: "تصميم الأبواب" },
+        options: [
+          { id: "oak-classic", name: "Natural Oak Veneer", type: "Standard", price: 0, color: "#A47E58" },
+          { id: "walnut-modern", name: "Dark Walnut Flush", type: "Upgrade", price: 12000, color: "#5C4033" },
+          { id: "white-louver", name: "Coastal White Lacquer", type: "Upgrade", price: 14000, color: "#ECEAE4" },
+        ],
+      },
+    ],
+    bathrooms: [
+      {
+        key: "bathroomTiles",
+        label: { en: "Bathroom Tiles", ar: "سيراميك الحمام" },
+        options: [
+          { id: "celyne-bath", name: "Cleopatra Celyne Matte", type: "Ceramic", price: 0, color: "#DCD7CE" },
+          { id: "marble-carrara", name: "Carrara White Vein", type: "Porcelain", price: 15000, color: "#F1F3F5" },
+        ],
+      },
+      {
+        key: "bathroomType",
+        label: { en: "Bathroom Type", ar: "نوع الحمام" },
+        options: [
+          { id: "shower-cabin", name: "Tempered Glass Cabin", type: "Standard", price: 0, color: "#CBD5E1" },
+          { id: "jacuzzi-tub", name: "Built-in Bathtub", type: "Upgrade", price: 18000, color: "#E2E8F0" },
+        ],
+      },
+      {
+        key: "bathroomSink",
+        label: { en: "Bathroom Sink", ar: "حوض الحمام" },
+        options: [
+          { id: "ideal-standard", name: "Ideal Standard Countertop", type: "Included", price: 0, color: "#F8FAFC" },
+          { id: "duravit-vanity", name: "Duravit Floating Vanity", type: "Upgrade", price: 9500, color: "#E2E8F0" },
+        ],
+      },
+      {
+        key: "toilet",
+        label: { en: "Toilet", ar: "المرحاض" },
+        options: [
+          { id: "floor-mounted", name: "Ideal Standard Close-Coupled", type: "Included", price: 0, color: "#F8FAFC" },
+          { id: "wall-hung", name: "Grohe Concealed Wall-Hung", type: "Upgrade", price: 11000, color: "#E2E8F0" },
+        ],
+      },
+      {
+        key: "sinkMixer",
+        label: { en: "Sink Mixer", ar: "خلاط الحوض" },
+        options: [
+          { id: "grohe-chrome", name: "Grohe Eurosmart Chrome", type: "Included", price: 0, color: "#94A3B8" },
+          { id: "grohe-brushed", name: "Grohe Brushed Gold", type: "Upgrade", price: 6500, color: "#C5A059" },
+        ],
+      },
+      {
+        key: "showerMixer",
+        label: { en: "Shower Mixer", ar: "خلاط الدش" },
+        options: [
+          { id: "hansgrohe-std", name: "Hansgrohe Raindance", type: "Included", price: 0, color: "#94A3B8" },
+          { id: "hansgrohe-thermo", name: "Thermostatic Concealed Set", type: "Upgrade", price: 12500, color: "#64748B" },
+        ],
+      },
+    ],
+    kitchen: [
+      {
+        key: "kitchenType",
+        label: { en: "Kitchen Type", ar: "نوع المطبخ" },
+        options: [
+          { id: "open-american", name: "Open American Kitchen", type: "Included", price: 0, color: "#E2E8F0" },
+          { id: "closed-chef", name: "Closed Glass Partition", type: "Upgrade", price: 16000, color: "#CBD5E1" },
+        ],
+      },
+      {
+        key: "kitchenTiles",
+        label: { en: "Kitchen Tiles", ar: "سيراميك المطبخ" },
+        options: [
+          { id: "dina-kitchen", name: "Cleopatra Dina 60×60", type: "Included", price: 0, color: "#D6CFC2" },
+          { id: "sky-ivory-k", name: "Cleopatra Sky Ivory", type: "Upgrade", price: 9000, color: "#F2EDE4" },
+        ],
+      },
+      {
+        key: "kitchenCountertop",
+        label: { en: "Kitchen Countertop", ar: "رخام المطبخ" },
+        options: [
+          { id: "granite-black", name: "Black Galaxy Granite", type: "Included", price: 0, color: "#1E293B" },
+          { id: "quartz-white", name: "Calacatta Quartz", type: "Upgrade", price: 15000, color: "#F8FAFC" },
+        ],
+      },
+      {
+        key: "kitchenSink",
+        label: { en: "Kitchen Sink", ar: "حوض المطبخ" },
+        options: [
+          { id: "franke-steel", name: "Franke Stainless Single", type: "Included", price: 0, color: "#94A3B8" },
+          { id: "franke-granite", name: "Franke Double Granite", type: "Upgrade", price: 7500, color: "#334155" },
+        ],
+      },
+      {
+        key: "kitchenMixer",
+        label: { en: "Kitchen Mixer", ar: "خلاط المطبخ" },
+        options: [
+          { id: "grohe-spout", name: "Grohe High-Spout Chrome", type: "Included", price: 0, color: "#94A3B8" },
+          { id: "grohe-pullout", name: "Grohe Pull-Out Spray", type: "Upgrade", price: 5500, color: "#64748B" },
+        ],
+      },
+    ],
+  },
+  portalUnits: {
+    "SH-A204": {
+      code: "SH-A204",
+      owner: { en: "Eng. Karim El-Sayed", ar: "م. كريم السيد" },
+      project: { en: "Shores – North Coast", ar: "شورز – الساحل الشمالي" },
+      unitType: { en: "3-Bedroom Chalet", ar: "شاليه 3 غرف" },
+      zone: { en: "Zone A – Building 4", ar: "المنطقة A – مبنى 4" },
+      floor: { en: "2nd Floor", ar: "الدور الثاني" },
+      area: "150 m²",
+      bedrooms: 3,
+      bathrooms: 2,
+      status: "inProgress",
+      basePrice: 8400000,
+      overallProgress: 68,
+      progressBars: [
+        { label: { en: "Structural Works", ar: "الأعمال الإنشائية" }, pct: 100 },
+        { label: { en: "External Finishing", ar: "التشطيبات الخارجية" }, pct: 90 },
+        { label: { en: "Internal Finishing", ar: "التشطيبات الداخلية" }, pct: 60 },
+        { label: { en: "Utilities & Services", ar: "المرافق والخدمات" }, pct: 40 },
+        { label: { en: "Landscaping", ar: "تنسيق الموقع والحدائق" }, pct: 20 },
+      ],
+      floorPlanRooms: [
+        { name: { en: "Living Room", ar: "غرفة المعيشة" }, dims: "6.0 × 4.5 m", x: 10, y: 10, w: 48, h: 42 },
+        { name: { en: "Kitchen", ar: "المطبخ" }, dims: "3.5 × 3.0 m", x: 60, y: 10, w: 30, h: 28 },
+        { name: { en: "Master Bedroom", ar: "غرفة النوم الرئيسية" }, dims: "4.5 × 4.0 m", x: 10, y: 55, w: 36, h: 35 },
+        { name: { en: "Bedroom 2", ar: "غرفة نوم 2" }, dims: "3.6 × 3.4 m", x: 48, y: 55, w: 22, h: 35 },
+        { name: { en: "Bedroom 3", ar: "غرفة نوم 3" }, dims: "3.5 × 3.2 m", x: 72, y: 55, w: 18, h: 35 },
+        { name: { en: "Main Bath", ar: "الحمام الرئيسي" }, dims: "2.5 × 2.0 m", x: 60, y: 40, w: 15, h: 13 },
+        { name: { en: "Bath 2", ar: "حمام 2" }, dims: "2.2 × 1.8 m", x: 76, y: 40, w: 14, h: 13 },
+      ],
+      payments: [
+        { id: "INS-01", label: { en: "Down Payment (10%)", ar: "مقدم التعاقد (10%)" }, date: "2025-03-15", amount: 840000, status: "paid" },
+        { id: "INS-02", label: { en: "Q2 2025 Installment", ar: "قسط الربع الثاني 2025" }, date: "2025-06-15", amount: 420000, status: "paid" },
+        { id: "INS-03", label: { en: "Q3 2025 Installment", ar: "قسط الربع الثالث 2025" }, date: "2025-09-15", amount: 420000, status: "paid" },
+        { id: "INS-04", label: { en: "Q4 2026 Installment", ar: "قسط الربع الرابع 2026" }, date: "2026-12-15", amount: 420000, status: "upcoming" },
+        { id: "INS-05", label: { en: "Handover Payment", ar: "دفعة الاستلام" }, date: "2027-06-01", amount: 840000, status: "pending" },
+      ],
+      documents: [
+        { id: "DOC-1", name: { en: "Sales & Purchase Contract", ar: "عقد البيع الابتدائي" }, type: "Contract", date: "2025-03-15", size: "2.4 MB" },
+        { id: "DOC-2", name: { en: "Unit Architectural Floor Plan", ar: "المخطط المعماري للوحدة" }, type: "Floor Plan", date: "2025-03-20", size: "1.8 MB" },
+        { id: "DOC-3", name: { en: "Finishing Specifications Sheet", ar: "جدول مواصفات التشطيب" }, type: "Specs", date: "2025-04-02", size: "950 KB" },
+        { id: "DOC-4", name: { en: "Payment Receipt #INS-01", ar: "إيصال سداد رقم INS-01" }, type: "Receipt", date: "2025-03-15", size: "420 KB" },
+      ],
+    },
+    "MF-B108": {
+      code: "MF-B108",
+      owner: { en: "Dr. Nadia Mansour", ar: "د. نادية منصور" },
+      project: { en: "Marina Flowers – North Coast", ar: "مارينا فلاورز – الساحل الشمالي" },
+      unitType: { en: "2-Bedroom Chalet", ar: "شاليه غرفتين" },
+      zone: { en: "Zone B – Building 8", ar: "المنطقة B – مبنى 8" },
+      floor: { en: "1st Floor", ar: "الدور الأول" },
+      area: "120 m²",
+      bedrooms: 2,
+      bathrooms: 2,
+      status: "delivered",
+      basePrice: 4850000,
+      overallProgress: 100,
+      progressBars: [
+        { label: { en: "Structural Works", ar: "الأعمال الإنشائية" }, pct: 100 },
+        { label: { en: "External Finishing", ar: "التشطيبات الخارجية" }, pct: 100 },
+        { label: { en: "Internal Finishing", ar: "التشطيبات الداخلية" }, pct: 100 },
+        { label: { en: "Utilities & Services", ar: "المرافق والخدمات" }, pct: 100 },
+        { label: { en: "Landscaping", ar: "تنسيق الموقع والحدائق" }, pct: 100 },
+      ],
+      floorPlanRooms: [
+        { name: { en: "Living Room", ar: "غرفة المعيشة" }, dims: "5.5 × 4.0 m", x: 10, y: 10, w: 50, h: 42 },
+        { name: { en: "Kitchen", ar: "المطبخ" }, dims: "3.2 × 2.8 m", x: 62, y: 10, w: 28, h: 28 },
+        { name: { en: "Master Bedroom", ar: "غرفة النوم الرئيسية" }, dims: "4.2 × 3.8 m", x: 10, y: 55, w: 40, h: 35 },
+        { name: { en: "Bedroom 2", ar: "غرفة نوم 2" }, dims: "3.5 × 3.2 m", x: 52, y: 55, w: 38, h: 35 },
+        { name: { en: "Main Bath", ar: "الحمام الرئيسي" }, dims: "2.4 × 2.0 m", x: 62, y: 40, w: 14, h: 13 },
+        { name: { en: "Bath 2", ar: "حمام 2" }, dims: "2.0 × 1.8 m", x: 77, y: 40, w: 13, h: 13 },
+      ],
+      payments: [
+        { id: "INS-01", label: { en: "Down Payment (20%)", ar: "مقدم التعاقد (20%)" }, date: "2023-05-10", amount: 970000, status: "paid" },
+        { id: "INS-02", label: { en: "Handover Settlement", ar: "دفعة الاستلام النهائية" }, date: "2025-07-01", amount: 970000, status: "paid" },
+      ],
+      documents: [
+        { id: "DOC-1", name: { en: "Final Handover Certificate", ar: "محضر الاستلام النهائي" }, type: "Contract", date: "2025-07-01", size: "1.9 MB" },
+        { id: "DOC-2", name: { en: "Unit Architectural Floor Plan", ar: "المخطط المعماري للوحدة" }, type: "Floor Plan", date: "2023-05-12", size: "1.5 MB" },
+      ],
+    },
+  },
+};
+
+</script>
+<script type="text/babel">
+const { useState } = React;
+
+window.BrandLogo = ({ light = false }) => (
+  <div className="flex items-center gap-3">
+    <div className={`w-10 h-10 rounded-lg flex items-center justify-center border ${light ? 'bg-white/10 border-gold/40' : 'bg-navy border-gold/30'} shadow-sm`}>
+      <svg viewBox="0 0 36 36" className="w-6 h-6" fill="none">
+        <path d="M6 30V14L18 6L30 14V30H22V20H14V30H6Z" stroke="#C5A059" strokeWidth="2.2" strokeLinejoin="round" />
+        <path d="M18 6V30" stroke="#C5A059" strokeWidth="1.5" strokeDasharray="2 2" />
+      </svg>
+    </div>
+    <div className="leading-tight">
+      <div className={`font-serif font-bold text-lg tracking-tight ${light ? 'text-white' : 'text-navy'}`}>
+        El Amar Group
+      </div>
+      <div className={`text-[11px] font-medium ${light ? 'text-gold-light' : 'text-gold-dark'}`}>
+        مجموعة العمار
+      </div>
+    </div>
+  </div>
+);
+
+window.TopUtilityBar = ({ lang, toggleLang, t }) => (
+  <div className="bg-navy text-white/90 text-xs py-2 border-b border-white/10 no-print">
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-2">
+      <div className="flex flex-wrap items-center gap-4 sm:gap-6">
+        <a href="tel:19783" className="flex items-center gap-1.5 hover:text-gold transition font-semibold">
+          <span className="text-gold">☎</span>
+          <span>{t.hotline}</span>
+        </a>
+        <a href="mailto:info@elamargroup.com" className="hidden sm:flex items-center gap-1.5 hover:text-gold transition">
+          <span className="text-gold">✉</span>
+          <span>{t.email}</span>
+        </a>
+        <span className="hidden lg:inline-block text-white/70 truncate max-w-md">
+          {t.addresses}
+        </span>
+      </div>
+      <button
+        onClick={toggleLang}
+        className="px-3 py-1 rounded bg-white/10 hover:bg-gold hover:text-navy font-semibold transition text-xs cursor-pointer"
+      >
+        {t.langToggle}
+      </button>
+    </div>
+  </div>
+);
+
+window.MainHeader = ({ route, navigate, t }) => {
+  const [drawerOpen, setDrawerOpen] = useState(false);
+
+  const navItems = [
+    { path: "/", label: t.nav.home },
+    { path: "/about", label: t.nav.about },
+    { path: "/projects", label: t.nav.projects },
+    { path: "/faq", label: t.nav.faq },
+    { path: "/contact", label: t.nav.contact },
+  ];
+
+  const handleNav = (path) => {
+    setDrawerOpen(false);
+    navigate(path);
+  };
+
+  return (
+    <header className="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm no-print">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 h-18 py-3 flex items-center justify-between">
+        <button onClick={() => handleNav("/")} className="text-start cursor-pointer">
+          <window.BrandLogo />
+        </button>
+
+        <nav className="hidden md:flex items-center gap-7">
+          {navItems.map((item) => {
+            const active = route === item.path || (item.path === "/projects" && route.startsWith("/projects/"));
+            return (
+              <button
+                key={item.path}
+                onClick={() => handleNav(item.path)}
+                className={`text-sm font-semibold transition cursor-pointer ${
+                  active ? "text-navy border-b-2 border-gold pb-1" : "text-slate-600 hover:text-navy"
+                }`}
+              >
+                {item.label}
+              </button>
+            );
+          })}
+        </nav>
+
+        <div className="flex items-center gap-3">
+          <button
+            onClick={() => handleNav("/portal")}
+            className="hidden sm:inline-flex items-center gap-2 bg-gold hover:bg-gold-dark text-navy font-bold text-sm px-5 py-2.5 rounded-lg shadow-sm transition cursor-pointer"
+          >
+            <span>{t.nav.portal}</span>
+          </button>
+
+          <button
+            onClick={() => setDrawerOpen(!drawerOpen)}
+            className="md:hidden p-2 rounded-lg border border-slate-200 text-navy hover:bg-slate-100 cursor-pointer"
+            aria-label="Toggle Menu"
+          >
+            <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              {drawerOpen ? (
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+              ) : (
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
+              )}
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      {drawerOpen && (
+        <div className="md:hidden bg-white border-t border-slate-200 px-4 py-4 space-y-2 shadow-lg">
+          {navItems.map((item) => (
+            <button
+              key={item.path}
+              onClick={() => handleNav(item.path)}
+              className={`block w-full text-start px-4 py-2.5 rounded-lg text-sm font-semibold ${
+                route === item.path ? "bg-navy text-white" : "text-slate-700 hover:bg-slate-100"
+              }`}
+            >
+              {item.label}
+            </button>
+          ))}
+          <button
+            onClick={() => handleNav("/portal")}
+            className="block w-full text-center bg-gold text-navy font-bold text-sm px-4 py-3 rounded-lg mt-3"
+          >
+            {t.nav.portal}
+          </button>
+        </div>
+      )}
+    </header>
+  );
+};
+
+window.Footer = ({ navigate, t }) => (
+  <footer className="bg-navy text-white pt-14 pb-8 border-t border-gold/20 no-print">
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-3 gap-10">
+      <div>
+        <window.BrandLogo light />
+        <p className="mt-4 text-sm text-white/75 leading-relaxed">
+          {t.about.subtitle}
+        </p>
+      </div>
+      <div>
+        <h4 className="text-gold font-bold text-sm uppercase tracking-wider mb-4">{t.footer.quickLinks}</h4>
+        <ul className="space-y-2.5 text-sm text-white/80">
+          <li><button onClick={() => navigate("/")} className="hover:text-gold transition cursor-pointer">{t.nav.home}</button></li>
+          <li><button onClick={() => navigate("/about")} className="hover:text-gold transition cursor-pointer">{t.nav.about}</button></li>
+          <li><button onClick={() => navigate("/projects")} className="hover:text-gold transition cursor-pointer">{t.nav.projects}</button></li>
+          <li><button onClick={() => navigate("/faq")} className="hover:text-gold transition cursor-pointer">{t.nav.faq}</button></li>
+          <li><button onClick={() => navigate("/portal")} className="hover:text-gold transition font-semibold text-gold cursor-pointer">{t.nav.portal}</button></li>
+        </ul>
+      </div>
+      <div>
+        <h4 className="text-gold font-bold text-sm uppercase tracking-wider mb-4">{t.footer.contactInfo}</h4>
+        <ul className="space-y-2.5 text-sm text-white/80">
+          <li><span className="text-gold font-semibold">☎ {t.hotline}</span></li>
+          <li>✉ {t.email}</li>
+          <li className="text-xs text-white/70 leading-relaxed">{t.addresses}</li>
+        </ul>
+      </div>
+    </div>
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 mt-10 pt-6 border-t border-white/10 text-center text-xs text-white/60">
+      {t.footer.rights}
+    </div>
+  </footer>
+);
+
+</script>
+<script type="text/babel">
+const { useState, useEffect } = React;
+
+window.HomePage = ({ lang, navigate, t }) => {
+  const [slide, setSlide] = useState(0);
+  const slides = [
+    {
+      title: t.home.heroTitle1,
+      sub: t.home.heroSub1,
+      img: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1600&q=80",
+      slug: "shores-north-coast",
+    },
+    {
+      title: t.home.heroTitle2,
+      sub: t.home.heroSub2,
+      img: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80",
+      slug: "marina-flowers",
+    },
+  ];
+
+  useEffect(() => {
+    const timer = setInterval(() => setSlide((s) => (s + 1) % slides.length), 6000);
+    return () => clearInterval(timer);
+  }, []);
+
+  const current = slides[slide];
+
+  return (
+    <div className="fade-in">
+      {/* Hero Slider */}
+      <section className="relative h-[540px] sm:h-[620px] bg-navy overflow-hidden">
+        <img
+          src={current.img}
+          alt={current.title}
+          className="absolute inset-0 w-full h-full object-cover opacity-55 transition-all duration-700"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-navy via-navy/50 to-transparent" />
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 h-full flex flex-col justify-center">
+          <span className="inline-block w-fit px-3.5 py-1 rounded-full bg-gold/20 border border-gold text-gold-light text-xs font-bold uppercase tracking-wider mb-4">
+            {t.home.heroBadge}
+          </span>
+          <h1 className="font-serif text-4xl sm:text-6xl font-bold text-white max-w-2xl leading-tight">
+            {current.title}
+          </h1>
+          <p className="mt-4 text-base sm:text-lg text-white/85 max-w-xl leading-relaxed">
+            {current.sub}
+          </p>
+          <div className="mt-8 flex flex-wrap gap-4">
+            <button
+              onClick={() => navigate(`/projects/${current.slug}`)}
+              className="bg-gold hover:bg-gold-dark text-navy font-bold px-7 py-3.5 rounded-lg shadow-lg transition cursor-pointer"
+            >
+              {t.home.exploreProjects}
+            </button>
+            <button
+              onClick={() => navigate("/portal")}
+              className="bg-white/10 hover:bg-white/20 backdrop-blur border border-white/30 text-white font-semibold px-7 py-3.5 rounded-lg transition cursor-pointer"
+            >
+              {t.home.clientPortal}
+            </button>
+          </div>
+
+          <div className="mt-10 flex gap-2">
+            {slides.map((_, idx) => (
+              <button
+                key={idx}
+                onClick={() => setSlide(idx)}
+                className={`h-2 rounded-full transition-all cursor-pointer ${
+                  slide === idx ? "w-10 bg-gold" : "w-3 bg-white/40"
+                }`}
+                aria-label={`Slide ${idx + 1}`}
+              />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Key Stats */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 -mt-12 relative z-10">
+        <div className="bg-white rounded-2xl shadow-xl border border-slate-100 grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 lg:divide-x rtl:lg:divide-x-reverse divide-slate-100">
+          {[
+            { val: t.home.stats.years, lbl: t.home.stats.yearsLabel },
+            { val: t.home.stats.projects, lbl: t.home.stats.projectsLabel },
+            { val: t.home.stats.resorts, lbl: t.home.stats.resortsLabel },
+            { val: t.home.stats.families, lbl: t.home.stats.familiesLabel },
+          ].map((st, i) => (
+            <div key={i} className="p-6 sm:p-8 text-center">
+              <div className="font-serif text-3xl sm:text-4xl font-bold text-navy">{st.val}</div>
+              <div className="mt-1 text-xs sm:text-sm font-medium text-slate-500">{st.lbl}</div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Featured Developments */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+          <div>
+            <h2 className="font-serif text-3xl font-bold text-navy">{t.home.featuredTitle}</h2>
+            <p className="mt-2 text-slate-600">{t.home.featuredSub}</p>
+          </div>
+          <button
+            onClick={() => navigate("/projects")}
+            className="text-sm font-bold text-gold-dark hover:text-navy transition cursor-pointer"
+          >
+            {t.home.exploreProjects} →
+          </button>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+          {window.EL_AMAR_DATA.projects.slice(0, 3).map((p) => (
+            <div
+              key={p.slug}
+              className="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl transition group flex flex-col"
+            >
+              <div className="relative h-56 overflow-hidden">
+                <img
+                  src={p.image}
+                  alt={p.name[lang]}
+                  className="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                />
+                <span className="absolute top-3 start-3 bg-navy/90 text-gold text-xs font-bold px-3 py-1 rounded-full uppercase">
+                  {t.projects[p.category]}
+                </span>
+              </div>
+              <div className="p-6 flex-1 flex flex-col">
+                <h3 className="font-serif text-xl font-bold text-navy">{p.name[lang]}</h3>
+                <p className="text-xs text-slate-500 mt-1">{p.location[lang]}</p>
+                <p className="text-sm text-slate-600 mt-3 line-clamp-2 flex-1">{p.summary[lang]}</p>
+                <div className="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between">
+                  <div>
+                    <div className="text-[11px] text-slate-400">{t.projects.startingFrom}</div>
+                    <div className="text-sm font-bold text-navy">{p.price[lang]}</div>
+                  </div>
+                  <button
+                    onClick={() => navigate(`/projects/${p.slug}`)}
+                    className="bg-navy hover:bg-gold hover:text-navy text-white text-xs font-bold px-4 py-2.5 rounded-lg transition cursor-pointer"
+                  >
+                    {t.home.viewDetails}
+                  </button>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Quick Inquiry Strip */}
+      <section className="bg-navy py-14">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+          <div className="text-white">
+            <h3 className="font-serif text-2xl sm:text-3xl font-bold">{t.home.quickInquiryTitle}</h3>
+            <p className="mt-2 text-white/80 text-sm sm:text-base">{t.home.quickInquirySub}</p>
+          </div>
+          <div className="flex flex-wrap gap-3">
+            <a
+              href="tel:19783"
+              className="bg-white/10 hover:bg-white/20 text-white font-bold px-6 py-3.5 rounded-lg border border-white/20 transition"
+            >
+              ☎ {t.hotline}
+            </a>
+            <button
+              onClick={() => navigate("/contact")}
+              className="bg-gold hover:bg-gold-dark text-navy font-bold px-6 py-3.5 rounded-lg shadow transition cursor-pointer"
+            >
+              {t.home.requestCallback}
+            </button>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+};
+
+window.AboutPage = ({ lang, t }) => {
+  const milestones = [
+    { year: "1991", title: { en: "Foundation in Cairo", ar: "التأسيس في القاهرة" }, desc: { en: "Established El Amar Group with flagship residential towers in Heliopolis.", ar: "تأسيس مجموعة العمار بأولى الأبراج السكنية في مصر الجديدة." } },
+    { year: "2006", title: { en: "Marina Flowers – North Coast", ar: "مارينا فلاورز – الساحل الشمالي" }, desc: { en: "Launched our signature coastal resort spanning lush botanical gardens.", ar: "إطلاق منتجعنا الساحلي المتميز وسط الحدائق النباتية." } },
+    { year: "2020", title: { en: "Shores – North Coast", ar: "شورز – الساحل الشمالي" }, desc: { en: "Introduced Mediterranean lagoon living at Km 76.", ar: "تقديم تجربة البحيرات المتوسطية في الكيلو 76." } },
+    { year: "2026", title: { en: "Integrated Client Portal", ar: "بوابة العملاء المتكاملة" }, desc: { en: "Digital transformation enabling live finishing customization & tracking.", ar: "التحول الرقمي لتمكين تخصيص التشطيبات ومتابعة التنفيذ." } },
+  ];
+
+  return (
+    <div className="fade-in max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16 space-y-14">
+      <div className="text-center max-w-3xl mx-auto">
+        <h1 className="font-serif text-3xl sm:text-4xl font-bold text-navy">{t.about.title}</h1>
+        <p className="mt-3 text-slate-600">{t.about.subtitle}</p>
+      </div>
+
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center bg-white p-8 rounded-2xl border border-slate-200 shadow-sm">
+        <div>
+          <h2 className="font-serif text-2xl font-bold text-navy">{t.about.historyTitle}</h2>
+          <p className="mt-4 text-slate-600 leading-relaxed">{t.about.historyText}</p>
+          <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div className="p-4 rounded-xl bg-offwhite border border-slate-200">
+              <h3 className="font-bold text-navy text-sm">{t.about.missionTitle}</h3>
+              <p className="mt-1.5 text-xs text-slate-600 leading-relaxed">{t.about.missionText}</p>
+            </div>
+            <div className="p-4 rounded-xl bg-offwhite border border-slate-200">
+              <h3 className="font-bold text-navy text-sm">{t.about.visionTitle}</h3>
+              <p className="mt-1.5 text-xs text-slate-600 leading-relaxed">{t.about.visionText}</p>
+            </div>
+          </div>
+        </div>
+        <img
+          src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80"
+          alt="El Amar Architecture"
+          className="rounded-xl w-full h-80 object-cover shadow"
+        />
+      </div>
+
+      {/* Leadership Message */}
+      <div className="bg-navy text-white p-8 sm:p-12 rounded-2xl text-center max-w-4xl mx-auto shadow-lg">
+        <span className="text-gold text-xs font-bold uppercase tracking-widest">{t.about.leadershipTitle}</span>
+        <blockquote className="mt-4 font-serif text-xl sm:text-2xl italic leading-relaxed">
+          "{t.about.leadershipQuote}"
+        </blockquote>
+        <div className="mt-5 text-sm font-semibold text-gold-light">{t.about.leadershipAuthor}</div>
+      </div>
+
+      {/* Milestones */}
+      <div>
+        <h2 className="font-serif text-2xl font-bold text-navy mb-6">{t.about.milestonesTitle}</h2>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          {milestones.map((m, i) => (
+            <div key={i} className="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+              <div className="text-gold font-serif text-2xl font-bold">{m.year}</div>
+              <h3 className="mt-2 font-bold text-navy">{m.title[lang]}</h3>
+              <p className="mt-2 text-xs text-slate-600 leading-relaxed">{m.desc[lang]}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+};
+
+window.ProjectsPage = ({ lang, navigate, t }) => {
+  const [filter, setFilter] = useState("all");
+  const list = window.EL_AMAR_DATA.projects.filter(
+    (p) => filter === "all" || p.category === filter
+  );
+
+  return (
+    <div className="fade-in max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+      <div className="text-center max-w-2xl mx-auto mb-10">
+        <h1 className="font-serif text-3xl sm:text-4xl font-bold text-navy">{t.projects.title}</h1>
+        <p className="mt-2 text-slate-600">{t.projects.subtitle}</p>
+      </div>
+
+      <div className="flex flex-wrap justify-center gap-2 mb-10">
+        {["all", "coastal", "residential", "commercial"].map((cat) => (
+          <button
+            key={cat}
+            onClick={() => setFilter(cat)}
+            className={`px-5 py-2 rounded-full text-sm font-semibold transition cursor-pointer ${
+              filter === cat
+                ? "bg-navy text-gold shadow"
+                : "bg-white text-slate-600 border border-slate-200 hover:bg-slate-100"
+            }`}
+          >
+            {t.projects[cat]}
+          </button>
+        ))}
+      </div>
+
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        {list.map((p) => (
+          <div key={p.slug} className="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-lg transition flex flex-col">
+            <div className="relative h-64">
+              <img src={p.image} alt={p.name[lang]} className="w-full h-full object-cover" />
+              <span className="absolute top-4 start-4 bg-navy text-gold text-xs font-bold px-3 py-1 rounded-full uppercase">
+                {t.projects[p.category]}
+              </span>
+            </div>
+            <div className="p-6 flex-1 flex flex-col">
+              <h2 className="font-serif text-2xl font-bold text-navy">{p.name[lang]}</h2>
+              <p className="text-xs text-slate-500 mt-1">{p.location[lang]}</p>
+              <p className="text-sm text-slate-600 mt-3 flex-1">{p.summary[lang]}</p>
+              <div className="mt-5 grid grid-cols-3 gap-2 pt-4 border-t border-slate-100 text-xs">
+                <div>
+                  <span className="text-slate-400 block">{t.projects.startingFrom}</span>
+                  <span className="font-bold text-navy">{p.price[lang]}</span>
+                </div>
+                <div>
+                  <span className="text-slate-400 block">{t.projects.areaRange}</span>
+                  <span className="font-bold text-navy">{p.areaRange[lang]}</span>
+                </div>
+                <div>
+                  <span className="text-slate-400 block">{t.projects.delivery}</span>
+                  <span className="font-bold text-navy">{p.delivery[lang]}</span>
+                </div>
+              </div>
+              <button
+                onClick={() => navigate(`/projects/${p.slug}`)}
+                className="mt-5 w-full bg-navy hover:bg-gold hover:text-navy text-white font-bold py-3 rounded-lg transition cursor-pointer"
+              >
+                {t.projects.viewProject}
+              </button>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+window.ProjectDetailPage = ({ slug, lang, navigate, t }) => {
+  const project = window.EL_AMAR_DATA.projects.find((p) => p.slug === slug) || window.EL_AMAR_DATA.projects[0];
+  const [sent, setSent] = useState(false);
+
+  return (
+    <div className="fade-in max-w-7xl mx-auto px-4 sm:px-6 py-10 space-y-10">
+      <button
+        onClick={() => navigate("/projects")}
+        className="text-sm font-semibold text-navy hover:text-gold transition cursor-pointer"
+      >
+        ← {t.projects.backToProjects}
+      </button>
+
+      <div className="relative h-72 sm:h-96 rounded-2xl overflow-hidden shadow-lg">
+        <img src={project.image} alt={project.name[lang]} className="w-full h-full object-cover" />
+        <div className="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/30 to-transparent flex flex-col justify-end p-8">
+          <span className="text-gold text-xs font-bold uppercase">{t.projects[project.category]}</span>
+          <h1 className="font-serif text-3xl sm:text-5xl font-bold text-white mt-1">{project.name[lang]}</h1>
+          <p className="text-white/80 text-sm mt-1">{project.location[lang]}</p>
+        </div>
+      </div>
+
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div className="lg:col-span-2 space-y-8">
+          <div className="bg-white p-6 rounded-2xl border border-slate-200">
+            <h2 className="font-serif text-xl font-bold text-navy mb-3">{t.projects.highlights}</h2>
+            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              {project.highlights[lang].map((h, i) => (
+                <li key={i} className="flex items-center gap-2 text-sm text-slate-700">
+                  <span className="text-gold font-bold">✓</span> {h}
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div className="bg-white p-6 rounded-2xl border border-slate-200">
+            <h2 className="font-serif text-xl font-bold text-navy mb-4">{t.projects.unitTypes}</h2>
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm text-start">
+                <thead className="bg-offwhite text-slate-500 text-xs uppercase">
+                  <tr>
+                    <th className="p-3 text-start">{t.portal.myUnit.labels.unitType}</th>
+                    <th className="p-3 text-start">{t.portal.unitSummary.area}</th>
+                    <th className="p-3 text-start">{t.projects.startingFrom}</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-100">
+                  {project.unitTypes.map((u, i) => (
+                    <tr key={i}>
+                      <td className="p-3 font-semibold text-navy">{u.type[lang]}</td>
+                      <td className="p-3">{u.area}</td>
+                      <td className="p-3 font-bold text-gold-dark">{u.price}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div className="bg-white p-6 rounded-2xl border border-slate-200">
+            <h2 className="font-serif text-xl font-bold text-navy mb-4">{t.projects.amenities}</h2>
+            <div className="flex flex-wrap gap-2.5">
+              {project.amenities[lang].map((a, i) => (
+                <span key={i} className="px-3.5 py-2 rounded-lg bg-offwhite border border-slate-200 text-xs font-semibold text-navy">
+                  {a}
+                </span>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <h2 className="font-serif text-xl font-bold text-navy mb-4">{t.projects.gallery}</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              {project.gallery.map((g, i) => (
+                <img key={i} src={g} alt="Gallery" className="h-44 w-full object-cover rounded-xl border border-slate-200" />
+              ))}
+            </div>
+          </div>
+        </div>
+
+        <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm h-fit sticky top-24">
+          <h3 className="font-serif text-xl font-bold text-navy mb-4">{t.projects.inquireTitle}</h3>
+          {sent ? (
+            <div className="p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm font-medium">
+              {t.projects.inquireSuccess}
+            </div>
+          ) : (
+            <form
+              onSubmit={(e) => {
+                e.preventDefault();
+                setSent(true);
+              }}
+              className="space-y-4"
+            >
+              <input required placeholder={t.contact.name} className="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm" />
+              <input required placeholder={t.contact.phone} className="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm" />
+              <textarea rows="3" placeholder={t.contact.message} className="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm" />
+              <button type="submit" className="w-full bg-gold hover:bg-gold-dark text-navy font-bold py-3 rounded-lg transition cursor-pointer">
+                {t.contact.send}
+              </button>
+            </form>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+};
+
+window.FaqPage = ({ lang, t }) => {
+  const [cat, setCat] = useState("booking");
+  const [openIdx, setOpenIdx] = useState(0);
+
+  const filtered = window.EL_AMAR_DATA.faqs.filter((f) => f.category === cat);
+
+  return (
+    <div className="fade-in max-w-4xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+      <div className="text-center mb-10">
+        <h1 className="font-serif text-3xl sm:text-4xl font-bold text-navy">{t.faq.title}</h1>
+        <p className="mt-2 text-slate-600">{t.faq.subtitle}</p>
+      </div>
+
+      <div className="flex flex-wrap justify-center gap-2 mb-8">
+        {Object.keys(t.faq.categories).map((key) => (
+          <button
+            key={key}
+            onClick={() => { setCat(key); setOpenIdx(0); }}
+            className={`px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition cursor-pointer ${
+              cat === key ? "bg-navy text-gold" : "bg-white border border-slate-200 text-slate-600"
+            }`}
+          >
+            {t.faq.categories[key]}
+          </button>
+        ))}
+      </div>
+
+      <div className="space-y-3">
+        {filtered.map((item, idx) => (
+          <div key={idx} className="bg-white rounded-xl border border-slate-200 overflow-hidden">
+            <button
+              onClick={() => setOpenIdx(openIdx === idx ? -1 : idx)}
+              className="w-full p-5 text-start flex items-center justify-between font-bold text-navy cursor-pointer"
+            >
+              <span>{item.q[lang]}</span>
+              <span className="text-gold text-xl">{openIdx === idx ? "−" : "+"}</span>
+            </button>
+            {openIdx === idx && (
+              <div className="px-5 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                {item.a[lang]}
+              </div>
+            )}
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+window.ContactPage = ({ lang, t }) => {
+  const [sent, setSent] = useState(false);
+
+  return (
+    <div className="fade-in max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+      <div className="text-center max-w-2xl mx-auto mb-12">
+        <h1 className="font-serif text-3xl sm:text-4xl font-bold text-navy">{t.contact.title}</h1>
+        <p className="mt-2 text-slate-600">{t.contact.subtitle}</p>
+      </div>
+
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
+        <div className="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm">
+          <h2 className="font-serif text-2xl font-bold text-navy mb-6">{t.contact.formTitle}</h2>
+          {sent ? (
+            <div className="p-5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 font-medium">
+              {t.contact.sentSuccess}
+            </div>
+          ) : (
+            <form
+              onSubmit={(e) => {
+                e.preventDefault();
+                setSent(true);
+              }}
+              className="space-y-4"
+            >
+              <div>
+                <label className="block text-xs font-bold text-slate-600 mb-1">{t.contact.name}</label>
+                <input required className="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm" />
+              </div>
+              <div>
+                <label className="block text-xs font-bold text-slate-600 mb-1">{t.contact.phone}</label>
+                <input required className="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm" />
+              </div>
+              <div>
+                <label className="block text-xs font-bold text-slate-600 mb-1">{t.contact.project}</label>
+                <select className="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm bg-white">
+                  {window.EL_AMAR_DATA.projects.map((p) => (
+                    <option key={p.slug}>{p.name[lang]}</option>
+                  ))}
+                </select>
+              </div>
+              <div>
+                <label className="block text-xs font-bold text-slate-600 mb-1">{t.contact.message}</label>
+                <textarea rows="4" required className="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm" />
+              </div>
+              <button type="submit" className="w-full bg-gold hover:bg-gold-dark text-navy font-bold py-3.5 rounded-lg transition cursor-pointer">
+                {t.contact.send}
+              </button>
+            </form>
+          )}
+        </div>
+
+        <div className="space-y-6">
+          <div className="bg-navy text-white p-6 rounded-2xl flex items-center justify-between">
+            <div>
+              <div className="text-xs text-gold font-bold uppercase">{t.contact.hotlineTitle}</div>
+              <div className="font-serif text-3xl font-bold mt-1">{t.hotline}</div>
+            </div>
+            <a href="tel:19783" className="bg-gold text-navy font-bold px-5 py-2.5 rounded-lg text-sm">
+              Call Now
+            </a>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div className="bg-white p-5 rounded-xl border border-slate-200">
+              <h3 className="font-bold text-navy text-sm">{t.contact.heliopolis}</h3>
+              <p className="text-xs text-slate-600 mt-2">{t.contact.heliopolisAddr}</p>
+              <p className="text-[11px] text-gold-dark font-semibold mt-2">{t.contact.hours}</p>
+            </div>
+            <div className="bg-white p-5 rounded-xl border border-slate-200">
+              <h3 className="font-bold text-navy text-sm">{t.contact.qasr}</h3>
+              <p className="text-xs text-slate-600 mt-2">{t.contact.qasrAddr}</p>
+              <p className="text-[11px] text-gold-dark font-semibold mt-2">{t.contact.hours}</p>
+            </div>
+          </div>
+
+          <div className="bg-white p-4 rounded-2xl border border-slate-200">
+            <h3 className="font-bold text-navy text-sm mb-3">{t.contact.mapTitle}</h3>
+            <div className="h-48 rounded-xl bg-slate-100 flex items-center justify-center text-slate-500 text-xs border border-slate-200">
+              📍 120 Al-Thawra St., Heliopolis, Cairo (30.0886° N, 31.3411° E)
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+</script>
+<script type="text/babel">
+const { useState } = React;
+
+window.PortalLoginPage = ({ lang, toggleLang, navigate, onLogin, t }) => {
+  const [unitCode, setUnitCode] = useState("SH-A204");
+  const [password, setPassword] = useState("elamar2026");
+  const [error, setError] = useState("");
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    const code = unitCode.trim().toUpperCase();
+    const validPass = password.trim() === "elamar2026" || password.trim() === "482910";
+    if (window.EL_AMAR_DATA.portalUnits[code] && validPass) {
+      setError("");
+      onLogin(code);
+    } else {
+      setError(t.portal.invalidCreds);
+    }
+  };
+
+  return (
+    <div className="min-h-screen bg-navy flex flex-col justify-center items-center p-4 fade-in">
+      <div className="w-full max-w-md bg-white rounded-2xl shadow-2xl overflow-hidden border border-gold/30">
+        <div className="bg-navy-dark p-6 text-white flex items-center justify-between border-b border-gold/20">
+          <window.BrandLogo light />
+          <button
+            onClick={toggleLang}
+            className="px-3 py-1 rounded bg-white/10 hover:bg-gold hover:text-navy text-xs font-bold transition cursor-pointer"
+          >
+            {t.langToggle}
+          </button>
+        </div>
+
+        <div className="p-8">
+          <h1 className="font-serif text-2xl font-bold text-navy">{t.portal.loginTitle}</h1>
+          <p className="text-xs text-slate-500 mt-1">{t.portal.loginSub}</p>
+
+          {error && (
+            <div className="mt-4 p-3 rounded-lg bg-red-50 border border-red-200 text-red-700 text-xs font-medium">
+              {error}
+            </div>
+          )}
+
+          <form onSubmit={handleSubmit} className="mt-6 space-y-4">
+            <div>
+              <label className="block text-xs font-bold text-slate-700 mb-1">{t.portal.unitCode}</label>
+              <input
+                value={unitCode}
+                onChange={(e) => setUnitCode(e.target.value)}
+                placeholder={t.portal.unitCodePlaceholder}
+                className="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-navy"
+                required
+              />
+            </div>
+            <div>
+              <label className="block text-xs font-bold text-slate-700 mb-1">{t.portal.passwordOtp}</label>
+              <input
+                type="password"
+                value={password}
+                onChange={(e) => setPassword(e.target.value)}
+                placeholder={t.portal.passwordPlaceholder}
+                className="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-navy"
+                required
+              />
+            </div>
+            <button
+              type="submit"
+              className="w-full bg-gold hover:bg-gold-dark text-navy font-bold py-3 rounded-lg shadow transition cursor-pointer"
+            >
+              {t.portal.signIn}
+            </button>
+          </form>
+
+          <div className="mt-5 p-3 rounded-lg bg-offwhite border border-slate-200 text-[11px] text-slate-600 text-center">
+            {t.portal.demoHint}
+          </div>
+
+          <button
+            onClick={() => navigate("/")}
+            className="mt-5 w-full text-center text-xs font-semibold text-navy hover:text-gold transition cursor-pointer"
+          >
+            ← {t.portal.backToHome}
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+window.PortalDashboard = ({ unitCode, section, lang, toggleLang, navigate, onLogout, onSwitchUnit, t }) => {
+  const unit = window.EL_AMAR_DATA.portalUnits[unitCode] || window.EL_AMAR_DATA.portalUnits["SH-A204"];
+  const [drawerOpen, setDrawerOpen] = useState(false);
+
+  // Finishing state
+  const [finishTab, setFinishTab] = useState("general");
+  const [selectedRoom, setSelectedRoom] = useState("Living Room");
+  const [previewRoom, setPreviewRoom] = useState("Living Room");
+  const [savedToast, setSavedToast] = useState(false);
+  const [selections, setSelections] = useState({
+    mainFlooring: "titanic-60",
+    wallPaint: "jotun-ivory",
+    doorDesign: "oak-classic",
+    bathroomTiles: "celyne-bath",
+    bathroomType: "shower-cabin",
+    bathroomSink: "ideal-standard",
+    toilet: "floor-mounted",
+    sinkMixer: "grohe-chrome",
+    showerMixer: "hansgrohe-std",
+    kitchenType: "open-american",
+    kitchenTiles: "dina-kitchen",
+    kitchenCountertop: "granite-black",
+    kitchenSink: "franke-steel",
+    kitchenMixer: "grohe-spout",
+  });
+
+  // Documents search
+  const [docSearch, setDocSearch] = useState("");
+
+  // Maintenance tickets
+  const [tickets, setTickets] = useState([
+    { id: "TK-104", category: "Plumbing", subject: "Balcony drain check", status: "Resolved", date: "2026-10-12" },
+    { id: "TK-118", category: "Electrical", subject: "Dimmer switch calibration", status: "In Progress", date: "2026-11-28" },
+  ]);
+  const [newTicket, setNewTicket] = useState({ category: "Plumbing", subject: "", description: "" });
+
+  // Messages
+  const [chatInput, setChatInput] = useState("");
+  const [messages, setMessages] = useState([
+    { sender: "support", text: lang === "ar" ? "مرحباً بكم في خدمة عملاء مجموعة العمار. كيف يمكننا مساعدتكم؟" : "Welcome to El Amar Customer Service. How can we assist you today?", time: "10:00 AM" },
+  ]);
+
+  const computeUpgradeCost = () => {
+    let total = 0;
+    Object.values(window.EL_AMAR_DATA.finishingCatalog).forEach((group) => {
+      group.forEach((item) => {
+        const opt = item.options.find((o) => o.id === selections[item.key]);
+        if (opt) total += opt.price;
+      });
+    });
+    return total;
+  };
+
+  const upgradeCost = computeUpgradeCost();
+  const totalContract = unit.basePrice + upgradeCost;
+
+  const navSections = [
+    { id: "my-unit", label: t.portal.sections.myUnit, icon: "🏠" },
+    { id: "finishing", label: t.portal.sections.finishing, icon: "🎨" },
+    { id: "preview", label: t.portal.sections.preview, icon: "👁" },
+    { id: "payments", label: t.portal.sections.payments, icon: "💳" },
+    { id: "construction", label: t.portal.sections.construction, icon: "🏗" },
+    { id: "documents", label: t.portal.sections.documents, icon: "📄" },
+    { id: "maintenance", label: t.portal.sections.maintenance, icon: "🔧" },
+    { id: "messages", label: t.portal.sections.messages, icon: "💬" },
+  ];
+
+  const activeSection = section || "my-unit";
+  const roomsList = ["Living Room", "Master Bedroom", "Bedroom 2", "Bedroom 3"];
+  const previewRoomsList = ["Living Room", "Master Bedroom", "Bedroom 2", "Bedroom 3", "Kitchen", "Main Bathroom", "Bathroom 2", "Bathroom 3"];
+
+  const getSelectedOption = (key) => {
+    for (const grp of Object.values(window.EL_AMAR_DATA.finishingCatalog)) {
+      const found = grp.find((i) => i.key === key);
+      if (found) return found.options.find((o) => o.id === selections[key]) || found.options[0];
+    }
+    return { name: "", color: "#E2E8F0" };
+  };
+
+  return (
+    <div className="min-h-screen bg-offwhite flex flex-col">
+      {/* Portal Top Bar */}
+      <header className="bg-navy text-white px-4 sm:px-6 py-3 flex items-center justify-between border-b border-gold/30 sticky top-0 z-40 no-print">
+        <div className="flex items-center gap-3">
+          <button
+            onClick={() => setDrawerOpen(!drawerOpen)}
+            className="lg:hidden p-2 rounded-lg bg-white/10 hover:bg-white/20 cursor-pointer"
+          >
+            ☰
+          </button>
+          <button onClick={() => navigate("/")} className="text-start cursor-pointer">
+            <window.BrandLogo light />
+          </button>
+        </div>
+
+        <div className="flex items-center gap-2 sm:gap-3">
+          <button
+            onClick={() => onSwitchUnit(unit.code === "SH-A204" ? "MF-B108" : "SH-A204")}
+            className="hidden sm:inline-block px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-semibold cursor-pointer"
+          >
+            {t.portal.switchUnit} ({unit.code === "SH-A204" ? "MF-B108" : "SH-A204"})
+          </button>
+          <button
+            onClick={toggleLang}
+            className="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-gold hover:text-navy text-xs font-bold transition cursor-pointer"
+          >
+            {t.langToggle}
+          </button>
+          <button
+            onClick={onLogout}
+            className="px-3 py-1.5 rounded-lg bg-gold text-navy text-xs font-bold hover:bg-gold-dark transition cursor-pointer"
+          >
+            {t.portal.logout}
+          </button>
+        </div>
+      </header>
+
+      {/* Active Unit Summary Strip */}
+      <div className="bg-white border-b border-slate-200 px-4 sm:px-6 py-3 no-print">
+        <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
+          <div className="flex flex-wrap items-center gap-3">
+            <span className="px-3 py-1 rounded-lg bg-navy text-gold font-bold text-sm">{unit.code}</span>
+            <div>
+              <div className="font-bold text-navy text-sm">{unit.project[lang]} — {unit.unitType[lang]}</div>
+              <div className="text-xs text-slate-500">
+                {unit.area} • {unit.bedrooms} {t.portal.unitSummary.bedrooms} • {unit.bathrooms} {t.portal.unitSummary.bathrooms}
+              </div>
+            </div>
+          </div>
+          <span className={`px-3 py-1 rounded-full text-xs font-bold ${
+            unit.status === "delivered" ? "bg-emerald-100 text-emerald-800" : "bg-amber-100 text-amber-800"
+          }`}>
+            {unit.status === "delivered" ? t.portal.unitSummary.delivered : t.portal.unitSummary.inProgress}
+          </span>
+        </div>
+      </div>
+
+      <div className="flex-1 max-w-7xl w-full mx-auto flex">
+        {/* Sidebar Desktop */}
+        <aside className="hidden lg:block w-64 shrink-0 bg-white border-e border-slate-200 p-4 space-y-1 no-print">
+          {navSections.map((s) => (
+            <button
+              key={s.id}
+              onClick={() => navigate(`/portal/${s.id}`)}
+              className={`w-full flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-semibold transition cursor-pointer ${
+                activeSection === s.id ? "bg-navy text-gold shadow-sm" : "text-slate-600 hover:bg-slate-100"
+              }`}
+            >
+              <span>{s.icon}</span>
+              <span>{s.label}</span>
+            </button>
+          ))}
+        </aside>
+
+        {/* Mobile Drawer */}
+        {drawerOpen && (
+          <div className="fixed inset-0 z-50 lg:hidden flex">
+            <div className="w-64 bg-white h-full p-4 space-y-1 shadow-2xl">
+              <div className="flex justify-between items-center pb-3 mb-2 border-b border-slate-200">
+                <span className="font-bold text-navy">{unit.code}</span>
+                <button onClick={() => setDrawerOpen(false)} className="text-slate-500 text-lg">✕</button>
+              </div>
+              {navSections.map((s) => (
+                <button
+                  key={s.id}
+                  onClick={() => { setDrawerOpen(false); navigate(`/portal/${s.id}`); }}
+                  className={`w-full flex items-center gap-3 px-4 py-2.5 rounded-lg text-sm font-semibold ${
+                    activeSection === s.id ? "bg-navy text-gold" : "text-slate-600"
+                  }`}
+                >
+                  <span>{s.icon}</span>
+                  <span>{s.label}</span>
+                </button>
+              ))}
+            </div>
+            <div className="flex-1 bg-black/40" onClick={() => setDrawerOpen(false)} />
+          </div>
+        )}
+
+        {/* Main Portal Content */}
+        <main className="flex-1 p-4 sm:p-6 lg:p-8 fade-in overflow-x-hidden">
+          {activeSection === "my-unit" && (
+            <div className="space-y-6">
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                {/* Master Plan */}
+                <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                  <h2 className="font-serif text-lg font-bold text-navy mb-4">{t.portal.myUnit.masterPlanTitle}</h2>
+                  <div className="relative h-64 bg-sky-50 rounded-xl border border-slate-200 p-4 overflow-hidden">
+                    <div className="absolute top-3 start-3 text-[11px] font-bold text-navy bg-white/80 px-2 py-1 rounded">Zone A</div>
+                    <div className="absolute top-3 end-3 text-[11px] font-bold text-navy bg-white/80 px-2 py-1 rounded">Zone B</div>
+                    {/* Lagoons */}
+                    <div className="absolute inset-x-12 top-16 bottom-12 bg-cyan-200/70 rounded-full border border-cyan-300 flex items-center justify-center text-xs font-semibold text-cyan-900">
+                      Crystal Lagoon
+                    </div>
+                    {/* Buildings */}
+                    <div className="absolute top-12 start-6 w-12 h-8 bg-slate-300 rounded border border-slate-400" />
+                    <div className="absolute bottom-8 start-10 w-14 h-8 bg-gold rounded border-2 border-navy flex items-center justify-center text-[10px] font-bold text-navy shadow-lg animate-pulse">
+                      {unit.code}
+                    </div>
+                    <div className="absolute top-14 end-8 w-12 h-8 bg-slate-300 rounded border border-slate-400" />
+                    <div className="absolute bottom-10 end-10 w-12 h-8 bg-slate-300 rounded border border-slate-400" />
+                  </div>
+                  <div className="mt-4 flex flex-wrap gap-4 text-xs text-slate-600">
+                    <span className="flex items-center gap-1.5"><span className="w-3 h-3 rounded bg-gold border border-navy inline-block" /> {t.portal.myUnit.legendYourUnit}</span>
+                    <span className="flex items-center gap-1.5"><span className="w-3 h-3 rounded bg-slate-300 inline-block" /> {t.portal.myUnit.legendBuildings}</span>
+                    <span className="flex items-center gap-1.5"><span className="w-3 h-3 rounded bg-cyan-200 inline-block" /> {t.portal.myUnit.legendFacilities}</span>
+                  </div>
+                </div>
+
+                {/* 2D Architectural Floor Plan */}
+                <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                  <h2 className="font-serif text-lg font-bold text-navy mb-4">{t.portal.myUnit.floorPlanTitle}</h2>
+                  <div className="relative h-64 bg-slate-50 rounded-xl border-2 border-navy/20">
+                    {unit.floorPlanRooms.map((r, i) => (
+                      <div
+                        key={i}
+                        style={{ left: `${r.x}%`, top: `${r.y}%`, width: `${r.w}%`, height: `${r.h}%` }}
+                        className="absolute border border-navy/40 bg-white/90 flex flex-col items-center justify-center p-1 text-center"
+                      >
+                        <span className="text-[10px] font-bold text-navy leading-tight">{r.name[lang]}</span>
+                        <span className="text-[9px] text-slate-500">{r.dims}</span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                {/* Unit Details */}
+                <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                  <h2 className="font-serif text-lg font-bold text-navy mb-4">{t.portal.myUnit.unitDetailsTitle}</h2>
+                  <div className="grid grid-cols-2 gap-3 text-sm">
+                    {[
+                      [t.portal.myUnit.labels.unitNumber, unit.code],
+                      [t.portal.myUnit.labels.unitType, unit.unitType[lang]],
+                      [t.portal.myUnit.labels.project, unit.project[lang]],
+                      [t.portal.myUnit.labels.zone, unit.zone[lang]],
+                      [t.portal.myUnit.labels.floor, unit.floor[lang]],
+                      [t.portal.myUnit.labels.area, unit.area],
+                      [t.portal.myUnit.labels.bedrooms, unit.bedrooms],
+                      [t.portal.myUnit.labels.bathrooms, unit.bathrooms],
+                    ].map(([k, v], i) => (
+                      <div key={i} className="p-3 rounded-lg bg-offwhite border border-slate-100">
+                        <div className="text-[11px] text-slate-400">{k}</div>
+                        <div className="font-bold text-navy mt-0.5">{v}</div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                {/* Project Progress */}
+                <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                  <h2 className="font-serif text-lg font-bold text-navy mb-4">{t.portal.myUnit.projectProgressTitle}</h2>
+                  <div className="space-y-4">
+                    {unit.progressBars.map((bar, i) => (
+                      <div key={i}>
+                        <div className="flex justify-between text-xs font-bold text-navy mb-1">
+                          <span>{bar.label[lang]}</span>
+                          <span>{bar.pct}%</span>
+                        </div>
+                        <div className="h-2.5 bg-slate-100 rounded-full overflow-hidden">
+                          <div className="h-full bg-gold rounded-full transition-all" style={{ width: `${bar.pct}%` }} />
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </div>
+          )}
+
+          {activeSection === "finishing" && (
+            <div className="space-y-6">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                  <h1 className="font-serif text-2xl font-bold text-navy">{t.portal.finishing.title}</h1>
+                  <p className="text-xs text-slate-500 mt-1">{t.portal.finishing.subtitle}</p>
+                </div>
+                <button
+                  onClick={() => { setSavedToast(true); setTimeout(() => setSavedToast(false), 3000); }}
+                  className="bg-gold hover:bg-gold-dark text-navy font-bold text-xs px-5 py-2.5 rounded-lg shadow cursor-pointer"
+                >
+                  {t.portal.finishing.saveSelections}
+                </button>
+              </div>
+
+              {savedToast && (
+                <div className="p-3 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-bold">
+                  ✓ {t.portal.finishing.savedToast}
+                </div>
+              )}
+
+              <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <div className="lg:col-span-2 space-y-5">
+                  {/* Category Tabs */}
+                  <div className="flex gap-2 border-b border-slate-200 pb-3">
+                    {["general", "bathrooms", "kitchen"].map((tab) => (
+                      <button
+                        key={tab}
+                        onClick={() => setFinishTab(tab)}
+                        className={`px-4 py-2 rounded-lg text-xs font-bold transition cursor-pointer ${
+                          finishTab === tab ? "bg-navy text-gold" : "bg-white text-slate-600 border border-slate-200"
+                        }`}
+                      >
+                        {t.portal.finishing.tabs[tab]}
+                      </button>
+                    ))}
+                  </div>
+
+                  {/* Room Selector Pills */}
+                  {finishTab === "general" && (
+                    <div className="flex flex-wrap gap-2">
+                      {roomsList.map((r) => (
+                        <button
+                          key={r}
+                          onClick={() => setSelectedRoom(r)}
+                          className={`px-3 py-1.5 rounded-full text-xs font-semibold cursor-pointer ${
+                            selectedRoom === r ? "bg-gold text-navy" : "bg-white border border-slate-200 text-slate-600"
+                          }`}
+                        >
+                          {r}
+                        </button>
+                      ))}
+                    </div>
+                  )}
+
+                  {/* Swatch Cards */}
+                  <div className="space-y-5">
+                    {window.EL_AMAR_DATA.finishingCatalog[finishTab].map((group) => (
+                      <div key={group.key} className="bg-white p-5 rounded-xl border border-slate-200">
+                        <h3 className="font-bold text-navy text-sm mb-3">{group.label[lang]}</h3>
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                          {group.options.map((opt) => {
+                            const active = selections[group.key] === opt.id;
+                            return (
+                              <button
+                                key={opt.id}
+                                onClick={() => setSelections({ ...selections, [group.key]: opt.id })}
+                                className={`flex items-center gap-3 p-3 rounded-xl border text-start transition cursor-pointer ${
+                                  active ? "border-navy bg-navy/5 ring-2 ring-gold" : "border-slate-200 hover:border-slate-300"
+                                }`}
+                              >
+                                <span
+                                  className="w-10 h-10 rounded-lg border border-slate-300 shrink-0"
+                                  style={{ backgroundColor: opt.color }}
+                                />
+                                <div className="flex-1 min-w-0">
+                                  <div className="text-xs font-bold text-navy truncate">{opt.name}</div>
+                                  <div className="text-[11px] text-slate-500">{opt.type}</div>
+                                </div>
+                                <span className={`text-[11px] font-bold px-2 py-0.5 rounded ${
+                                  opt.price === 0 ? "bg-emerald-100 text-emerald-800" : "bg-gold/20 text-navy"
+                                }`}>
+                                  {opt.price === 0 ? t.portal.finishing.included : `+${opt.price.toLocaleString()} EGP`}
+                                </span>
+                              </button>
+                            );
+                          })}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                {/* Live Unit Preview Panel */}
+                <div className="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm h-fit sticky top-24 space-y-4">
+                  <h3 className="font-serif text-lg font-bold text-navy">{t.portal.finishing.livePreview}</h3>
+                  <select
+                    value={previewRoom}
+                    onChange={(e) => setPreviewRoom(e.target.value)}
+                    className="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs font-semibold bg-white"
+                  >
+                    {previewRoomsList.map((r) => (
+                      <option key={r} value={r}>{r}</option>
+                    ))}
+                  </select>
+
+                  <div
+                    className="h-44 rounded-xl border border-slate-200 p-4 flex flex-col justify-between transition-colors"
+                    style={{ backgroundColor: getSelectedOption("wallPaint").color }}
+                  >
+                    <div className="bg-white/90 px-3 py-1 rounded text-xs font-bold text-navy w-fit">
+                      {previewRoom}
+                    </div>
+                    <div
+                      className="h-14 rounded-lg border border-black/10 flex items-center px-3 text-[11px] font-bold text-navy shadow-inner"
+                      style={{
+                        backgroundColor: previewRoom.includes("Bath")
+                          ? getSelectedOption("bathroomTiles").color
+                          : previewRoom === "Kitchen"
+                          ? getSelectedOption("kitchenTiles").color
+                          : getSelectedOption("mainFlooring").color,
+                      }}
+                    >
+                      {previewRoom.includes("Bath")
+                        ? getSelectedOption("bathroomTiles").name
+                        : previewRoom === "Kitchen"
+                        ? getSelectedOption("kitchenTiles").name
+                        : getSelectedOption("mainFlooring").name}
+                    </div>
+                  </div>
+
+                  <div className="p-4 rounded-xl bg-navy text-white">
+                    <div className="text-xs text-white/70">{t.portal.finishing.totalUpgrades}</div>
+                    <div className="font-serif text-2xl font-bold text-gold mt-1">
+                      {upgradeCost.toLocaleString()} EGP
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          )}
+
+          {activeSection === "preview" && (
+            <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-5">
+              <div className="flex flex-wrap items-center justify-between gap-4">
+                <h1 className="font-serif text-2xl font-bold text-navy">{t.portal.sections.preview}</h1>
+                <div className="flex flex-wrap gap-2">
+                  {previewRoomsList.map((r) => (
+                    <button
+                      key={r}
+                      onClick={() => setPreviewRoom(r)}
+                      className={`px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer ${
+                        previewRoom === r ? "bg-navy text-gold" : "bg-offwhite text-slate-600"
+                      }`}
+                    >
+                      {r}
+                    </button>
+                  ))}
+                </div>
+              </div>
+              <div
+                className="h-80 rounded-2xl border border-slate-200 p-8 flex flex-col justify-between"
+                style={{ backgroundColor: getSelectedOption("wallPaint").color }}
+              >
+                <div className="bg-white/95 px-4 py-2 rounded-xl shadow w-fit">
+                  <div className="text-sm font-bold text-navy">{previewRoom}</div>
+                  <div className="text-xs text-slate-500">Wall: {getSelectedOption("wallPaint").name}</div>
+                </div>
+                <div
+                  className="h-24 rounded-xl border border-black/10 p-4 flex items-center justify-between shadow-inner"
+                  style={{ backgroundColor: getSelectedOption("mainFlooring").color }}
+                >
+                  <span className="text-sm font-bold text-navy">Flooring: {getSelectedOption("mainFlooring").name}</span>
+                  <span className="text-xs font-bold bg-navy text-gold px-3 py-1 rounded-full">
+                    Upgrades: {upgradeCost.toLocaleString()} EGP
+                  </span>
+                </div>
+              </div>
+            </div>
+          )}
+
+          {activeSection === "payments" && (
+            <div className="space-y-6">
+              <div className="flex items-center justify-between">
+                <h1 className="font-serif text-2xl font-bold text-navy">{t.portal.payments.title}</h1>
+                <button
+                  onClick={() => window.print()}
+                  className="bg-navy text-white text-xs font-bold px-4 py-2.5 rounded-lg hover:bg-gold hover:text-navy transition cursor-pointer no-print"
+                >
+                  🖨 {t.portal.payments.printSchedule}
+                </button>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div className="bg-white p-5 rounded-xl border border-slate-200">
+                  <div className="text-xs text-slate-500">{t.portal.payments.basePrice}</div>
+                  <div className="font-serif text-xl font-bold text-navy mt-1">{unit.basePrice.toLocaleString()} EGP</div>
+                </div>
+                <div className="bg-white p-5 rounded-xl border border-slate-200">
+                  <div className="text-xs text-slate-500">{t.portal.payments.upgradesPrice}</div>
+                  <div className="font-serif text-xl font-bold text-gold-dark mt-1">+{upgradeCost.toLocaleString()} EGP</div>
+                </div>
+                <div className="bg-navy text-white p-5 rounded-xl">
+                  <div className="text-xs text-white/70">{t.portal.payments.totalContract}</div>
+                  <div className="font-serif text-xl font-bold text-gold mt-1">{totalContract.toLocaleString()} EGP</div>
+                </div>
+              </div>
+
+              <div className="bg-white rounded-2xl border border-slate-200 overflow-x-auto">
+                <table className="w-full text-sm text-start">
+                  <thead className="bg-offwhite text-xs text-slate-500 uppercase">
+                    <tr>
+                      <th className="p-4 text-start">{t.portal.payments.installment}</th>
+                      <th className="p-4 text-start">{t.portal.payments.dueDate}</th>
+                      <th className="p-4 text-start">{t.portal.payments.amount}</th>
+                      <th className="p-4 text-start">{t.portal.payments.status}</th>
+                      <th className="p-4 text-start no-print">{t.portal.payments.receipt}</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-slate-100">
+                    {unit.payments.map((p) => (
+                      <tr key={p.id}>
+                        <td className="p-4 font-bold text-navy">{p.label[lang]}</td>
+                        <td className="p-4 text-slate-600">{p.date}</td>
+                        <td className="p-4 font-semibold">{p.amount.toLocaleString()}</td>
+                        <td className="p-4">
+                          <span className={`px-2.5 py-1 rounded-full text-xs font-bold ${
+                            p.status === "paid" ? "bg-emerald-100 text-emerald-800" :
+                            p.status === "upcoming" ? "bg-amber-100 text-amber-800" : "bg-slate-100 text-slate-600"
+                          }`}>
+                            {t.portal.payments[p.status]}
+                          </span>
+                        </td>
+                        <td className="p-4 no-print">
+                          {p.status === "paid" && (
+                            <button onClick={() => window.print()} className="text-xs font-bold text-gold-dark hover:underline cursor-pointer">
+                              {t.portal.payments.downloadReceipt}
+                            </button>
+                          )}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          )}
+
+          {activeSection === "construction" && (
+            <div className="space-y-6">
+              <h1 className="font-serif text-2xl font-bold text-navy">{t.portal.construction.title}</h1>
+              <div className="bg-white p-6 rounded-2xl border border-slate-200 space-y-4">
+                <div className="flex justify-between items-center">
+                  <span className="font-bold text-navy">{t.portal.construction.overall}</span>
+                  <span className="font-serif text-2xl font-bold text-gold-dark">{unit.overallProgress}%</span>
+                </div>
+                <div className="space-y-3">
+                  {unit.progressBars.map((b, i) => (
+                    <div key={i}>
+                      <div className="flex justify-between text-xs font-semibold mb-1">
+                        <span>{b.label[lang]}</span>
+                        <span>{b.pct}%</span>
+                      </div>
+                      <div className="h-2.5 bg-slate-100 rounded-full overflow-hidden">
+                        <div className="h-full bg-navy rounded-full" style={{ width: `${b.pct}%` }} />
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          )}
+
+          {activeSection === "documents" && (
+            <div className="space-y-5">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <h1 className="font-serif text-2xl font-bold text-navy">{t.portal.documents.title}</h1>
+                <input
+                  value={docSearch}
+                  onChange={(e) => setDocSearch(e.target.value)}
+                  placeholder={t.portal.documents.searchPlaceholder}
+                  className="px-4 py-2 rounded-lg border border-slate-300 text-sm bg-white"
+                />
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                {unit.documents
+                  .filter((d) => d.name[lang].toLowerCase().includes(docSearch.toLowerCase()))
+                  .map((d) => (
+                    <div key={d.id} className="bg-white p-5 rounded-xl border border-slate-200 flex items-center justify-between">
+                      <div>
+                        <span className="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-offwhite text-navy border border-slate-200">{d.type}</span>
+                        <h3 className="font-bold text-navy text-sm mt-2">{d.name[lang]}</h3>
+                        <p className="text-xs text-slate-400 mt-1">{d.date} • {d.size}</p>
+                      </div>
+                      <button onClick={() => window.print()} className="bg-navy text-gold text-xs font-bold px-3 py-2 rounded-lg cursor-pointer">
+                        {t.portal.documents.download}
+                      </button>
+                    </div>
+                  ))}
+              </div>
+            </div>
+          )}
+
+          {activeSection === "maintenance" && (
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+              <div className="bg-white p-6 rounded-2xl border border-slate-200">
+                <h2 className="font-serif text-xl font-bold text-navy mb-4">{t.portal.maintenance.newTicket}</h2>
+                <form
+                  onSubmit={(e) => {
+                    e.preventDefault();
+                    setTickets([
+                      { id: `TK-${120 + tickets.length}`, category: newTicket.category, subject: newTicket.subject, status: "Open", date: "2026-12-08" },
+                      ...tickets,
+                    ]);
+                    setNewTicket({ category: "Plumbing", subject: "", description: "" });
+                  }}
+                  className="space-y-4"
+                >
+                  <select
+                    value={newTicket.category}
+                    onChange={(e) => setNewTicket({ ...newTicket, category: e.target.value })}
+                    className="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm bg-white"
+                  >
+                    <option>Plumbing</option>
+                    <option>Electrical</option>
+                    <option>HVAC</option>
+                    <option>Finishing</option>
+                  </select>
+                  <input
+                    required
+                    value={newTicket.subject}
+                    onChange={(e) => setNewTicket({ ...newTicket, subject: e.target.value })}
+                    placeholder={t.portal.maintenance.subject}
+                    className="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm"
+                  />
+                  <textarea
+                    rows="3"
+                    value={newTicket.description}
+                    onChange={(e) => setNewTicket({ ...newTicket, description: e.target.value })}
+                    placeholder={t.portal.maintenance.description}
+                    className="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm"
+                  />
+                  <button type="submit" className="w-full bg-gold text-navy font-bold py-3 rounded-lg cursor-pointer">
+                    {t.portal.maintenance.submit}
+                  </button>
+                </form>
+              </div>
+
+              <div className="bg-white p-6 rounded-2xl border border-slate-200 space-y-3">
+                <h2 className="font-serif text-xl font-bold text-navy mb-2">{t.portal.maintenance.myTickets}</h2>
+                {tickets.map((tk) => (
+                  <div key={tk.id} className="p-4 rounded-xl bg-offwhite border border-slate-200 flex items-center justify-between">
+                    <div>
+                      <div className="text-xs font-bold text-navy">{tk.id} — {tk.subject}</div>
+                      <div className="text-[11px] text-slate-500">{tk.category} • {tk.date}</div>
+                    </div>
+                    <span className="px-2.5 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800">{tk.status}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {activeSection === "messages" && (
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+              <div className="bg-white p-6 rounded-2xl border border-slate-200 flex flex-col h-96">
+                <h2 className="font-serif text-lg font-bold text-navy mb-3">{t.portal.messages.supportChat}</h2>
+                <div className="flex-1 overflow-y-auto space-y-3 mb-3">
+                  {messages.map((m, i) => (
+                    <div key={i} className={`p-3 rounded-xl text-xs max-w-[80%] ${
+                      m.sender === "user" ? "bg-navy text-white ms-auto" : "bg-offwhite text-navy border border-slate-200"
+                    }`}>
+                      <div>{m.text}</div>
+                      <div className="text-[10px] opacity-60 mt-1">{m.time}</div>
+                    </div>
+                  ))}
+                </div>
+                <form
+                  onSubmit={(e) => {
+                    e.preventDefault();
+                    if (!chatInput.trim()) return;
+                    setMessages([...messages, { sender: "user", text: chatInput, time: "Just now" }]);
+                    setChatInput("");
+                  }}
+                  className="flex gap-2"
+                >
+                  <input
+                    value={chatInput}
+                    onChange={(e) => setChatInput(e.target.value)}
+                    placeholder={t.portal.messages.typeMessage}
+                    className="flex-1 px-3 py-2 rounded-lg border border-slate-300 text-sm"
+                  />
+                  <button type="submit" className="bg-gold text-navy font-bold px-4 py-2 rounded-lg text-sm cursor-pointer">
+                    {t.portal.messages.send}
+                  </button>
+                </form>
+              </div>
+
+              <div className="bg-white p-6 rounded-2xl border border-slate-200 space-y-3">
+                <h2 className="font-serif text-lg font-bold text-navy mb-2">{t.portal.messages.announcements}</h2>
+                <div className="p-4 rounded-xl bg-offwhite border border-slate-200">
+                  <div className="text-xs font-bold text-gold-dark">Shores – North Coast</div>
+                  <div className="text-sm font-bold text-navy mt-1">Summer 2027 Beach Club & Lagoon Readiness</div>
+                  <p className="text-xs text-slate-600 mt-1">Phase 1 lagoon filling is scheduled for Q1 2027 ahead of summer handover.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-offwhite border border-slate-200">
+                  <div className="text-xs font-bold text-gold-dark">Marina Flowers</div>
+                  <div className="text-sm font-bold text-navy mt-1">Annual Landscaping & Pool Maintenance</div>
+                  <p className="text-xs text-slate-600 mt-1">All 12 resort pools are undergoing seasonal inspection and upgrade.</p>
+                </div>
+              </div>
+            </div>
+          )}
+        </main>
+      </div>
+    </div>
+  );
+};
+
+</script>
+<script type="text/babel">
+const { useState, useEffect } = React;
+
+const App = () => {
+  const [lang, setLang] = useState("en");
+  const [route, setRoute] = useState(() => window.location.hash.replace(/^#/, "") || "/");
+  const [authUnit, setAuthUnit] = useState(null);
+
+  useEffect(() => {
+    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+    document.documentElement.lang = lang;
+  }, [lang]);
+
+  useEffect(() => {
+    const onHashChange = () => {
+      setRoute(window.location.hash.replace(/^#/, "") || "/");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+    window.addEventListener("hashchange", onHashChange);
+    return () => window.removeEventListener("hashchange", onHashChange);
+  }, []);
+
+  const navigate = (path) => {
+    window.location.hash = path;
+  };
+
+  const toggleLang = () => setLang((l) => (l === "en" ? "ar" : "en"));
+  const t = window.EL_AMAR_I18N[lang];
+
+  // Portal routes
+  if (route.startsWith("/portal")) {
+    if (!authUnit || route === "/portal/login") {
+      return (
+        <window.PortalLoginPage
+          lang={lang}
+          toggleLang={toggleLang}
+          navigate={navigate}
+          t={t}
+          onLogin={(code) => {
+            setAuthUnit(code);
+            navigate("/portal/my-unit");
+          }}
+        />
+      );
+    }
+
+    const section = route.split("/")[2] || "my-unit";
+    return (
+      <window.PortalDashboard
+        unitCode={authUnit}
+        section={section}
+        lang={lang}
+        toggleLang={toggleLang}
+        navigate={navigate}
+        t={t}
+        onSwitchUnit={(code) => setAuthUnit(code)}
+        onLogout={() => {
+          setAuthUnit(null);
+          navigate("/portal/login");
+        }}
+      />
+    );
+  }
+
+  // Public Corporate Website routes
+  const renderPublicPage = () => {
+    if (route === "/" || route === "") {
+      return <window.HomePage lang={lang} navigate={navigate} t={t} />;
+    }
+    if (route === "/about") {
+      return <window.AboutPage lang={lang} t={t} />;
+    }
+    if (route === "/projects") {
+      return <window.ProjectsPage lang={lang} navigate={navigate} t={t} />;
+    }
+    if (route.startsWith("/projects/")) {
+      const slug = route.replace("/projects/", "");
+      return <window.ProjectDetailPage slug={slug} lang={lang} navigate={navigate} t={t} />;
+    }
+    if (route === "/faq") {
+      return <window.FaqPage lang={lang} t={t} />;
+    }
+    if (route === "/contact") {
+      return <window.ContactPage lang={lang} t={t} />;
+    }
+    return <window.HomePage lang={lang} navigate={navigate} t={t} />;
+  };
+
+  return (
+    <div className="min-h-screen flex flex-col">
+      <window.TopUtilityBar lang={lang} toggleLang={toggleLang} t={t} />
+      <window.MainHeader route={route} navigate={navigate} t={t} />
+      <main className="flex-1">{renderPublicPage()}</main>
+      <window.Footer navigate={navigate} t={t} />
+    </div>
+  );
+};
+
+const root = ReactDOM.createRoot(document.getElementById("root"));
+root.render(<App />);
+
+</script>
 </body>
 </html>
+
